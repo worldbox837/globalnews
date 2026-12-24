@@ -10,21 +10,21 @@
     "lng": 127,
     "dx": 45,
     "dy": -25,
-    "title": "작년 日노동생산성, 한국에 밀린 OECD 31위…역대 최저",
-    "shortTitle": "작년 日노동생산성,",
+    "title": "러시아 외교관 \"북한은 진정한 전략적 동반자…보답할 것\"",
+    "shortTitle": "러시아 외교관 북한은",
     "live": {
-      "headline": "작년 日노동생산성, 한국에 밀린 OECD 31위…역대 최저",
-      "time": "6시간 전",
+      "headline": "러시아 외교관 \"북한은 진정한 전략적 동반자…보답할 것\"",
+      "time": "5시간 전",
       "summary": [
-        "[실시간 속보] 작년 日노동생산성, 한국에 밀린 OECD 31위…역대 최저",
-        "(도쿄=연합뉴스) 조성미 특파원 = 일본 근로자의 노동생산성이 한국과 폴란드에 밀리며 역대 가장 낮은 수준을 기록했다.",
-        "발행: 6시간 전 (연합뉴스 국제)"
+        "[실시간 속보] 러시아 외교관 \"북한은 진정한 전략적 동반자…보답할 것\"",
+        "(이스탄불=연합뉴스) 류미나 특파원 = 러시아 고위 외교관이 북한군의 우크라이나 참전과 관련해 '보답하겠다'고 언급했다.",
+        "발행: 5시간 전 (연합뉴스 국제)"
       ],
-      "detail": "(도쿄=연합뉴스) 조성미 특파원 = 일본 근로자의 노동생산성이 한국과 폴란드에 밀리며 역대 가장 낮은 수준을 기록했다.",
+      "detail": "(이스탄불=연합뉴스) 류미나 특파원 = 러시아 고위 외교관이 북한군의 우크라이나 참전과 관련해 '보답하겠다'고 언급했다.",
       "sources": [
         {
-          "title": "작년 日노동생산성, 한국에 밀린 OECD 31위…역대 최저",
-          "url": "https://www.yna.co.kr/view/AKR20261224081900073",
+          "title": "러시아 외교관 \"북한은 진정한 전략적 동반자…보답할 것\"",
+          "url": "https://www.yna.co.kr/view/AKR20261224173900108",
           "media": "연합뉴스 국제"
         }
       ]
@@ -46,18 +46,26 @@
     ],
     "relatedNews": [
       {
-        "title": "다카이치 '불통' 도마에도…자민당, 총리 국회출석 축소 추진",
+        "title": "작년 日노동생산성, 한국에 밀린 OECD 31위…역대 최저",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
+        "time": "15시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224081900073",
+        "summary": "(도쿄=연합뉴스) 조성미 특파원 = 일본 근로자의 노동생산성이 한국과 폴란드에 밀리며 역대 가장 낮은 수준을 기록했다."
+      },
+      {
+        "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
+        "category": "정치·외교",
+        "media": "연합뉴스 경제",
         "time": "7시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224068700073",
-        "summary": "(도쿄=연합뉴스) 조성미 특파원 = 일본 국회가 23일 감세안, 비례대표 수 감축 등 굵직한 사안을 매듭짓고 임시국회 회기를 종료한 가운데 다카..."
+        "url": "https://www.yna.co.kr/view/AKR20261224170700002",
+        "summary": "(서울=연합뉴스) 배영경 기자 = 서울대학교병원이 카드결제 서비스를 위탁 운용한 외부 업체가 해킹되면서 환자 개인정보가 일부 유출된 것으로 나타..."
       },
       {
         "title": "한은, 1월 최대 7.4조원 규모 통화안정증권 발행",
         "category": "정치·외교",
         "media": "연합뉴스 경제",
-        "time": "1시간 전",
+        "time": "10시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224148600002",
         "summary": "(서울=연합뉴스) 이도흔 기자 = 다음 달 최대 7조4천억원 규모의 통화안정증권(통안증권)을 발행할 계획이라고 24일 밝혔다."
       },
@@ -65,7 +73,7 @@
         "title": "[경제스냅] 신한은행, 발달장애인 연주단 '신한 SOL레미오' 성탄절 콘서트",
         "category": "경제·테크",
         "media": "연합뉴스 경제",
-        "time": "3시간 전",
+        "time": "11시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224128100002",
         "summary": "▲ 신한은행은 24일 서울 중구 본점 대강당에서 임직원과 함께하는 '신한 SOL레미오 크리스마스 콘서트'를 열었다. '신한 SOL레미오'는 장애..."
       },
@@ -73,17 +81,9 @@
         "title": "[게시판] 한국거래소, 제53보병사단에 위문금 전달",
         "category": "정치·외교",
         "media": "연합뉴스 경제",
-        "time": "3시간 전",
+        "time": "12시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224116600008",
         "summary": "▲ 한국거래소는 정은보 이사장과 임직원들이 24일 부산 지역에 위치한 제53보병사단을 방문해 위문금을 전달했다고 밝혔다. 한국거래소는 매년 군 ..."
-      },
-      {
-        "title": "한국거래소, 차기 이사장 선임 위한 후보추천위 구성 완료",
-        "category": "정치·외교",
-        "media": "연합뉴스 경제",
-        "time": "3시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224113700008",
-        "summary": "(서울=연합뉴스) 김유아 기자 = 정은보 한국거래소 이사장의 임기 만료가 두 달 앞으로 다가온 가운데 거래소가 차기 이사장 선임을 위한 후보추천..."
       }
     ]
   },
@@ -98,21 +98,21 @@
     "lng": 125.7,
     "dx": 30,
     "dy": -25,
-    "title": "블룸버그 \"北 대러 무기 공급 사실상 중단…드론 활용 증가 탓\"(종합)",
-    "shortTitle": "블룸버그 北 대러 무기",
+    "title": "美 \"한미외교장관, 동맹현대화·日과 3자협력·北비핵화 논의\"",
+    "shortTitle": "美 한미외교장관,",
     "live": {
-      "headline": "블룸버그 \"北 대러 무기 공급 사실상 중단…드론 활용 증가 탓\"(종합)",
-      "time": "3시간 전",
+      "headline": "美 \"한미외교장관, 동맹현대화·日과 3자협력·北비핵화 논의\"",
+      "time": "22분 전",
       "summary": [
-        "[실시간 속보] 블룸버그 \"北 대러 무기 공급 사실상 중단…드론 활용 증가 탓\"(종합)",
-        "(서울=연합뉴스) 이신영 곽민서 기자 = 우크라이나 전쟁 양상 변화로 북한의 대러시아 무기 공급이 사실상 중단됐다는 분석이 나왔다.",
-        "발행: 3시간 전 (연합뉴스 국제)"
+        "[실시간 속보] 美 \"한미외교장관, 동맹현대화·日과 3자협력·北비핵화 논의\"",
+        "(워싱턴=연합뉴스) 백나리 특파원 = 미국 국무부는 한미 외교장관이 동맹의 현대화와 북한 비핵화, 일본과의 3자 협력 강화를 논의했다고 밝혔다.",
+        "발행: 22분 전 (연합뉴스 국제)"
       ],
-      "detail": "(서울=연합뉴스) 이신영 곽민서 기자 = 우크라이나 전쟁 양상 변화로 북한의 대러시아 무기 공급이 사실상 중단됐다는 분석이 나왔다.",
+      "detail": "(워싱턴=연합뉴스) 백나리 특파원 = 미국 국무부는 한미 외교장관이 동맹의 현대화와 북한 비핵화, 일본과의 3자 협력 강화를 논의했다고 밝혔다.",
       "sources": [
         {
-          "title": "블룸버그 \"北 대러 무기 공급 사실상 중단…드론 활용 증가 탓\"(종합)",
-          "url": "https://www.yna.co.kr/view/AKR20261224081351009",
+          "title": "美 \"한미외교장관, 동맹현대화·日과 3자협력·北비핵화 논의\"",
+          "url": "https://www.yna.co.kr/view/AKR20261225003100071",
           "media": "연합뉴스 국제"
         }
       ]
@@ -134,65 +134,73 @@
     ],
     "relatedNews": [
       {
+        "title": "러시아 외교관 \"북한은 진정한 전략적 동반자…보답할 것\"",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "5시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224173900108",
+        "summary": "(이스탄불=연합뉴스) 류미나 특파원 = 러시아 고위 외교관이 북한군의 우크라이나 참전과 관련해 '보답하겠다'고 언급했다."
+      },
+      {
+        "title": "블룸버그 \"北 대러 무기 공급 사실상 중단…드론 활용 증가 탓\"(종합)",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "12시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224081351009",
+        "summary": "(서울=연합뉴스) 이신영 곽민서 기자 = 우크라이나 전쟁 양상 변화로 북한의 대러시아 무기 공급이 사실상 중단됐다는 분석이 나왔다."
+      },
+      {
         "title": "블룸버그 \"北 대러 무기 공급 사실상 중단…드론 활용 증가 탓\"",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "6시간 전",
+        "time": "15시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224081300009",
         "summary": "(서울=연합뉴스) 이신영 기자 = 우크라이나 전쟁 양상 변화로 북한의 대러시아 무기 공급이 사실상 중단됐다는 분석이 나왔다."
       },
       {
-        "title": "[포토뉴스]러시아, ‘탈환’ 쿠르스크에 북한군 참전 기념비 - 경향신문",
+        "title": "[사진] 쿠르스크에 북한군 참전 추모 시설 세워져 - 뉴스핌",
         "category": "정치·외교",
         "media": "구글 뉴스 세계",
-        "time": "22시간 전",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hbXk0cUs5OTBiWml2RnZxR1F5RlZDVmNDSlpVUHdPYy1lbEoxczJlLXdWbXVjU1AtZHUtRUUzT212ckpocXE4V2E0UGprV1I5bU1IZ1AwY3VsUdIBX0FVX3lxTE5PbUpaTzU5cVI3eUctMDNtWVNNSjM0TzdRc2tycTBPcE8zLVdIX2YxSWprLWhqUTNDLXZOX3M5aFMxOTYwU0VmODhHVWNQbHRqWXdjdVN0WjFWc1F4NThF?oc=5",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hbXk0cUs5OTBiWml2RnZxR1..."
+        "time": "4시간 전",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85d28wRGc4ckZXOWpsbDNvbmM0WDJQMURtdHhlWjQ4SHdHaE9ycXdLOXYzUzdWdVRtbE1ic1RuUzhJRXZ1akR6b19xWkg3LU1VWnZLcEc0SE9JbnZY?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE85d28wRGc4ckZXOWpsbDNvbmM0WDJQMU..."
       },
       {
         "title": "[단독]드론戰 위협한 北, 접경지 운용 첫 포착… 실전배치 촉각 - 동아일보",
         "category": "정치·외교",
         "media": "구글 뉴스 테크",
-        "time": "14시간 전",
+        "time": "23시간 전",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10MHdZQXdrZ0IzY3ZPaDk4N3k0eW9pV1h6ajRLYlBWQjdPVThCTHViN1k4QXV3N3BzNmZOVGtQZnItUWdqREtvN0VPYUdBUXVqR0lGdjFUV3dTTlZ3d0tVaGQwQ2ZDVHpGV0pjS1hCT0dYVFB5OW1r?oc=5",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE10MHdZQXdrZ0IzY3ZPaDk4N3k0eW9pV1..."
-      },
-      {
-        "title": "[인터뷰] 고이즈미 日방위상 \"북러협력 심각한 우려…韓과 드론 등 협력\"",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "3시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224104500073",
-        "summary": "(도쿄=연합뉴스) 조성미 특파원 = 고이즈미 신지로 일본 방위상은 러시아와 북한 간의 군사 협력이 우크라이나 정세뿐 아니라 한국을 포함한 일본 ..."
       }
     ]
   },
   {
     "id": "issue-cn",
-    "category": "politics",
-    "categoryName": "정치·외교",
-    "color": "#3b82f6",
+    "category": "environment",
+    "categoryName": "환경·재난",
+    "color": "#10b981",
     "country": "중국 (베이징)",
     "flag": "🇨🇳",
     "lat": 39.9,
     "lng": 116.4,
     "dx": 20,
     "dy": 25,
-    "title": "상하이 '무허가 차량호출 퇴출'에 혼란…\"택시 1만대 늘릴 것\"",
-    "shortTitle": "상하이 무허가 차량호출",
+    "title": "WHO 전문가들 \"중국 메르스, 카자흐 낙타 바이러스와 유전적 유사\"",
+    "shortTitle": "WHO 전문가들 중국",
     "live": {
-      "headline": "상하이 '무허가 차량호출 퇴출'에 혼란…\"택시 1만대 늘릴 것\"",
-      "time": "1시간 전",
+      "headline": "WHO 전문가들 \"중국 메르스, 카자흐 낙타 바이러스와 유전적 유사\"",
+      "time": "56분 전",
       "summary": [
-        "[실시간 속보] 상하이 '무허가 차량호출 퇴출'에 혼란…\"택시 1만대 늘릴 것\"",
-        "(상하이=연합뉴스) 차병섭 특파원 = 중국 경제중심지 상하이에서 무허가 차량호출 서비스 퇴출 조치로 혼란이 이어지자, 당국이 내년 2월 춘제(설...",
-        "발행: 1시간 전 (연합뉴스 국제)"
+        "[실시간 속보] WHO 전문가들 \"중국 메르스, 카자흐 낙타 바이러스와 유전적 유사\"",
+        "(요하네스버그=연합뉴스) 나확진 특파원 = 세계보건기구(WHO) 전문가들이 최근 중국에서 발병한 중동호흡기증후군(MERS·메르스) 환자의 바이러...",
+        "발행: 56분 전 (연합뉴스 국제)"
       ],
-      "detail": "(상하이=연합뉴스) 차병섭 특파원 = 중국 경제중심지 상하이에서 무허가 차량호출 서비스 퇴출 조치로 혼란이 이어지자, 당국이 내년 2월 춘제(설...",
+      "detail": "(요하네스버그=연합뉴스) 나확진 특파원 = 세계보건기구(WHO) 전문가들이 최근 중국에서 발병한 중동호흡기증후군(MERS·메르스) 환자의 바이러...",
       "sources": [
         {
-          "title": "상하이 '무허가 차량호출 퇴출'에 혼란…\"택시 1만대 늘릴 것\"",
-          "url": "https://www.yna.co.kr/view/AKR20261224153200089",
+          "title": "WHO 전문가들 \"중국 메르스, 카자흐 낙타 바이러스와 유전적 유사\"",
+          "url": "https://www.yna.co.kr/view/AKR20261225003000099",
           "media": "연합뉴스 국제"
         }
       ]
@@ -213,10 +221,26 @@
     ],
     "relatedNews": [
       {
+        "title": "달 탐사 본격화하는 中…\"내년 창어7호·란웨1호 비행 임무\"",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "7시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224167600009",
+        "summary": "(서울=연합뉴스) 이상현 기자 = 2030년까지 유인 우주선의 달 착륙을 목표로 내건 중국이 내년 '창어(嫦娥) 7호'와 '란웨(攬月) 1호' ..."
+      },
+      {
+        "title": "상하이 '무허가 차량호출 퇴출'에 혼란…\"택시 1만대 늘릴 것\"",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "9시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224153200089",
+        "summary": "(상하이=연합뉴스) 차병섭 특파원 = 중국 경제중심지 상하이에서 무허가 차량호출 서비스 퇴출 조치로 혼란이 이어지자, 당국이 내년 2월 춘제(설..."
+      },
+      {
         "title": "中관영매체 일제히 장진호 전투 부각…\"오늘은 승리 76주년\"",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "1시간 전",
+        "time": "9시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224157100083",
         "summary": "(베이징=연합뉴스) 한종구 특파원 = 중국 주요 관영 매체들이 크리스마스이브인 24일 6·25전쟁 당시 장진호 전투를 잇따라 조명하며 \"76년 ..."
       },
@@ -224,7 +248,7 @@
         "title": "日법원, '흉기들고 中대사관 침입' 前자위대 장교 집행유예 판결(종합)",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "1시간 전",
+        "time": "10시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224077051073",
         "summary": "(도쿄·베이징=연합뉴스) 조성미 정성조 특파원 = 지난 3월 주일 중국대사관에 흉기를 들고 침입한 일본 육상자위대 전 장교에 대해 일본 법원이 ..."
       },
@@ -232,54 +256,38 @@
         "title": "中외교부 \"美반도체법안, 미중 무역합의 심각 위배…시행말아야\"",
         "category": "경제·테크",
         "media": "연합뉴스 국제",
-        "time": "1시간 전",
+        "time": "10시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224144500083",
         "summary": "(베이징=연합뉴스) 정성조 특파원 = 중국 외교부는 미국 의회의 반도체 수출 통제 강화 입법이 미중 양국의 무역 휴전 합의에 어긋나는 것이라며 ..."
-      },
-      {
-        "title": "中 랴오닝성 앞바다서 어선 전복…7명 실종·3명 구조",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "2시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224137900009",
-        "summary": "(서울=연합뉴스) 이상현 기자 = 중국 랴오닝성 앞바다에서 어선이 뒤집히면서 7명이 실종됐다."
-      },
-      {
-        "title": "[르포] 간송 떠난 석사자상…中베이징서 '한중 우호' 상징으로",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "2시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224133100083",
-        "summary": "(베이징=연합뉴스) 한종구 특파원 = 짙은 붉은색 벽을 배경으로 커다란 돌사자 두 마리가 나란히 자리 잡고 있다."
       }
     ]
   },
   {
     "id": "issue-jp",
-    "category": "economy",
-    "categoryName": "경제·테크",
-    "color": "#ef4444",
+    "category": "politics",
+    "categoryName": "정치·외교",
+    "color": "#3b82f6",
     "country": "일본 (도쿄)",
     "flag": "🇯🇵",
     "lat": 35.7,
     "lng": 139.7,
     "dx": 55,
     "dy": -15,
-    "title": "일본은행 총재 \"AI 동향, 금리인상 시기·속도 결정시 중요변수\"",
-    "shortTitle": "일본은행 총재 AI",
+    "title": "美 \"한미외교장관, 동맹현대화·日과 3자협력·北비핵화 논의\"",
+    "shortTitle": "美 한미외교장관,",
     "live": {
-      "headline": "일본은행 총재 \"AI 동향, 금리인상 시기·속도 결정시 중요변수\"",
-      "time": "1시간 전",
+      "headline": "美 \"한미외교장관, 동맹현대화·日과 3자협력·北비핵화 논의\"",
+      "time": "22분 전",
       "summary": [
-        "[실시간 속보] 일본은행 총재 \"AI 동향, 금리인상 시기·속도 결정시 중요변수\"",
-        "(도쿄=연합뉴스) 이도연 특파원 = 우에다 가즈오 일본은행 총재가 향후 금리 인상 방침과 관련해 인공지능(AI)의 세계적 동향을 주시하겠다는 뜻...",
-        "발행: 1시간 전 (연합뉴스 국제)"
+        "[실시간 속보] 美 \"한미외교장관, 동맹현대화·日과 3자협력·北비핵화 논의\"",
+        "(워싱턴=연합뉴스) 백나리 특파원 = 미국 국무부는 한미 외교장관이 동맹의 현대화와 북한 비핵화, 일본과의 3자 협력 강화를 논의했다고 밝혔다.",
+        "발행: 22분 전 (연합뉴스 국제)"
       ],
-      "detail": "(도쿄=연합뉴스) 이도연 특파원 = 우에다 가즈오 일본은행 총재가 향후 금리 인상 방침과 관련해 인공지능(AI)의 세계적 동향을 주시하겠다는 뜻...",
+      "detail": "(워싱턴=연합뉴스) 백나리 특파원 = 미국 국무부는 한미 외교장관이 동맹의 현대화와 북한 비핵화, 일본과의 3자 협력 강화를 논의했다고 밝혔다.",
       "sources": [
         {
-          "title": "일본은행 총재 \"AI 동향, 금리인상 시기·속도 결정시 중요변수\"",
-          "url": "https://www.yna.co.kr/view/AKR20261224156600073",
+          "title": "美 \"한미외교장관, 동맹현대화·日과 3자협력·北비핵화 논의\"",
+          "url": "https://www.yna.co.kr/view/AKR20261225003100071",
           "media": "연합뉴스 국제"
         }
       ]
@@ -300,10 +308,26 @@
     ],
     "relatedNews": [
       {
-        "title": "日법원, '흉기들고 中대사관 침입' 前자위대 장교 집행유예 판결(종합)",
+        "title": "러, 일본인 15명 등 16명 무기한 입국금지…대러 제재 맞대응",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
         "time": "1시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261225001900108",
+        "summary": "(이스탄불=연합뉴스) 류미나 특파원 = 러시아가 일본의 대러 제재에 맞서 일본인 15명 등 16명의 러시아 입국을 무기한 금지했다."
+      },
+      {
+        "title": "일본은행 총재 \"AI 동향, 금리인상 시기·속도 결정시 중요변수\"",
+        "category": "경제·테크",
+        "media": "연합뉴스 국제",
+        "time": "9시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224156600073",
+        "summary": "(도쿄=연합뉴스) 이도연 특파원 = 우에다 가즈오 일본은행 총재가 향후 금리 인상 방침과 관련해 인공지능(AI)의 세계적 동향을 주시하겠다는 뜻..."
+      },
+      {
+        "title": "日법원, '흉기들고 中대사관 침입' 前자위대 장교 집행유예 판결(종합)",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "10시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224077051073",
         "summary": "(도쿄·베이징=연합뉴스) 조성미 정성조 특파원 = 지난 3월 주일 중국대사관에 흉기를 들고 침입한 일본 육상자위대 전 장교에 대해 일본 법원이 ..."
       },
@@ -311,7 +335,7 @@
         "title": "해군, 日 '독도 억지' 나흘만에 독도 방어훈련…日 항의(종합)",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "2시간 전",
+        "time": "10시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224080251504",
         "summary": "(서울·도쿄=연합뉴스) 전명훈 기자 이도연 특파원 = 우리 군이 지난 22일 독도 인근 해역에서 올해 두 번째 '동해 영토수호훈련'(독도방어훈련..."
       },
@@ -319,25 +343,9 @@
         "title": "고물가에 日 직장인 35% \"점심값 2천500원 미만\"",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "3시간 전",
+        "time": "11시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224124500009",
         "summary": "(서울=연합뉴스) 최이락 기자 = 고물가 속에 일본 직장인들 사이에서 한 끼 점심값이 300엔(약 2천500원) 미만이라는 응답이 가장 많았다."
-      },
-      {
-        "title": "고향기부 답례품으로 순금 주는 日지자체들…\"사실상 현금 환급\"",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "3시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224116000009",
-        "summary": "(서울=연합뉴스) 최이락 기자 = 일본에서 지방 재정 확충과 지역 활성화를 위해 도입된 고향납세(고향사랑기부) 제도의 답례품으로 순금을 내놓는 ..."
-      },
-      {
-        "title": "中, 대만 동부 해역 2차 단속…\"日·필리핀이 권익 침해\"",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "3시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224114800009",
-        "summary": "(서울=연합뉴스) 이상현 기자 = 일본과 필리핀의 배타적경제수역(EEZ)·대륙붕 경계 획정 협상에 반발한 중국이 대만 동부 해역에서 두 번째 단..."
       }
     ]
   },
@@ -356,11 +364,11 @@
     "shortTitle": "中, 대만 동부 해역",
     "live": {
       "headline": "中, 대만 동부 해역 2차 단속…\"日·필리핀이 권익 침해\"",
-      "time": "3시간 전",
+      "time": "12시간 전",
       "summary": [
         "[실시간 속보] 中, 대만 동부 해역 2차 단속…\"日·필리핀이 권익 침해\"",
         "(서울=연합뉴스) 이상현 기자 = 일본과 필리핀의 배타적경제수역(EEZ)·대륙붕 경계 획정 협상에 반발한 중국이 대만 동부 해역에서 두 번째 단...",
-        "발행: 3시간 전 (연합뉴스 국제)"
+        "발행: 12시간 전 (연합뉴스 국제)"
       ],
       "detail": "(서울=연합뉴스) 이상현 기자 = 일본과 필리핀의 배타적경제수역(EEZ)·대륙붕 경계 획정 협상에 반발한 중국이 대만 동부 해역에서 두 번째 단...",
       "sources": [
@@ -390,7 +398,7 @@
         "title": "대만, 1인당 40만원 'AI 보너스' 내달 지급 시작",
         "category": "경제·테크",
         "media": "연합뉴스 국제",
-        "time": "4시간 전",
+        "time": "12시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224106700009",
         "summary": "(타이베이=연합뉴스) 김철문 통신원 = 세계적인 인공지능(AI) 산업 호황으로 세수가 늘어난 대만이 1인당 1만 대만달러(약 40만원)의 현금을..."
       },
@@ -398,7 +406,7 @@
         "title": "라이칭더 대만 총통 \"3군 전력과 국방 자원 통합 필요\"",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "7시간 전",
+        "time": "15시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224074500009",
         "summary": "(타이베이=연합뉴스) 김철문 통신원 = 대만을 겨냥한 중국의 군사적 압박이 거세지는 가운데 라이칭더 대만 총통은 \"육해공 3군 전력과 국방 자원..."
       }
@@ -406,74 +414,49 @@
   },
   {
     "id": "issue-in",
-    "category": "politics",
-    "categoryName": "정치·외교",
-    "color": "#3b82f6",
+    "category": "economy",
+    "categoryName": "경제·테크",
+    "color": "#ef4444",
     "country": "인도 (뉴델리)",
     "flag": "🇮🇳",
     "lat": 28.6,
     "lng": 77.2,
     "dx": 35,
     "dy": 30,
-    "title": "“이런 웅장한 풍경은 처음” 외국인도 감탄한 연말 ‘인증샷 성지’ - 중앙일보",
-    "shortTitle": "이런 웅장한 풍경은 처음",
+    "title": "인도 글로벌 제조업 허브 도약과 식량 인플레이션 관리",
+    "shortTitle": "인도 경제성장·물가",
     "live": {
-      "headline": "“이런 웅장한 풍경은 처음” 외국인도 감탄한 연말 ‘인증샷 성지’ - 중앙일보",
-      "time": "1일 전",
+      "headline": "인도 글로벌 제조업 허브 도약과 식량 인플레이션 관리",
+      "time": "글로벌 모니터링",
       "summary": [
-        "[실시간 속보] “이런 웅장한 풍경은 처음” 외국인도 감탄한 연말 ‘인증샷 성지’ - 중앙일보",
-        "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE45MEQ3N2VfT1FwTnRYa20xSU1kc3E0Q3pHVndUb0RP",
-        "발행: 1일 전 (구글 뉴스 비즈니스)"
+        "인도 주요 경제·안보 핵심 현안 지속 모니터링",
+        "글로벌 공급망 및 국제 정세 파급 효과 분석",
+        "주요 외신 및 국제기구 정책 대응 동향"
       ],
-      "detail": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE45MEQ3N2VfT1FwTnRYa20xSU1kc3E0Q3pHVndUb0RPMDFGY3ZjOWN4T1dLUERoVVhNZ0RlSFpuRWNTUTluS3FNbnhiOEtUcHJVVmlmT1l3?oc=5\"",
+      "detail": "인도 (뉴델리) 관련 주요 정책과 경제 동향을 24시간 실시간 모니터링하고 있습니다.",
       "sources": [
         {
-          "title": "“이런 웅장한 풍경은 처음” 외국인도 감탄한 연말 ‘인증샷 성지’ - 중앙일보",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45MEQ3N2VfT1FwTnRYa20xSU1kc3E0Q3pHVndUb0RPMDFGY3ZjOWN4T1dLUERoVVhNZ0RlSFpuRWNTUTluS3FNbnhiOEtUcHJVVmlmT1l3?oc=5",
-          "media": "구글 뉴스 비즈니스"
+          "title": "인도 (뉴델리) 공식 현안 브리핑",
+          "url": "https://news.google.com",
+          "media": "글로벌 외신 종합"
         }
       ]
     },
     "deepDive": {
-      "headline": "인도 주요 현안 심층 분석 및 지정학적 리포트",
-      "tag": "글로벌 심층 브리핑",
+      "headline": "인도 핵심 지정학적 리포트",
+      "tag": "심층 기획",
       "summary": [
-        "인도 관련 대외 통상 및 안보 파급 효과 점검",
-        "동아시아 및 글로벌 공급망에 미치는 영향 분석",
-        "주요 정책 당국 및 국제기구 대응 동향 모니터링"
+        "지역 안보 및 통상 협력 현황",
+        "글로벌 원자재 및 에너지 수급 동향",
+        "향후 정책 전망과 리스크 관리"
       ],
-      "detail": "인도 (뉴델리) 관련 최신 동향은 글로벌 경제 및 안보 구도에 중대한 영향을 미치고 있습니다."
+      "detail": "인도 (뉴델리)의 전략적 위치와 경제적 영향력에 대한 분석 리포트입니다."
     },
     "countryAliases": [
       "India",
       "IN"
     ],
-    "relatedNews": [
-      {
-        "title": "차주 집까지 스스로 달려갔다…테슬라 ‘사이버캡’ 개인에 첫 인도 - 매일경제",
-        "category": "정치·외교",
-        "media": "구글 뉴스 비즈니스",
-        "time": "11시간 전",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iYU5HSHZjV013QTZCWTd3UGlmLXFVNXlvZGw4M2NqWl9HanFtTzRsbVVWQWM1TFE3dVYwTTdhV0szODExWk1oMEwzbVdMdw?oc=5",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iYU5HSHZjV013QTZCWTd3UG..."
-      },
-      {
-        "title": "2017년 비트코인 고점 맞힌 마크 다우 “비트코인도 결국 소음과 투기일 뿐” - 블록미디어",
-        "category": "정치·외교",
-        "media": "구글 뉴스 테크",
-        "time": "1일 전",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXaG1lNVp0aXhfUXdWSXRZeTlsZ3F4ZEdxZGp0VTI0Q0JabHVDaUFneDJoekNoOTNINDZMYkZOSGk0WXJLcjF4R1NSdkZ3VGM2cnd0cklDbEE?oc=5",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXaG1lNVp0aXhfUXdWSXRZeTlsZ3F4ZE..."
-      },
-      {
-        "title": "몰디브, 72년 지켜온 사형집행 유예 폐기…야권 반대에도 강행",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "7시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224065800009",
-        "summary": "(서울=연합뉴스) 유창엽 기자 = 인도양 섬나라 몰디브가 마약 밀수와 강력범죄 억제 수단 강화를 이유로 72년간 유지해온 사형집행 유예를 폐기했..."
-      }
-    ]
+    "relatedNews": []
   },
   {
     "id": "issue-th",
@@ -536,11 +519,11 @@
     "shortTitle": "우리은행, 베트남",
     "live": {
       "headline": "우리은행, 베트남 현지법인서 10억원대 금융사고",
-      "time": "2시간 전",
+      "time": "11시간 전",
       "summary": [
         "[실시간 속보] 우리은행, 베트남 현지법인서 10억원대 금융사고",
         "(서울=연합뉴스) 이도흔 기자 = 우리은행은 베트남 현지법인에서 펌뱅킹 관련 비정상 자금이체 거래가 발생했다고 24일 공시했다.",
-        "발행: 2시간 전 (연합뉴스 경제)"
+        "발행: 11시간 전 (연합뉴스 경제)"
       ],
       "detail": "(서울=연합뉴스) 이도흔 기자 = 우리은행은 베트남 현지법인에서 펌뱅킹 관련 비정상 자금이체 거래가 발생했다고 24일 공시했다.",
       "sources": [
@@ -568,10 +551,18 @@
     ],
     "relatedNews": [
       {
+        "title": "파키스탄 장례식장서 자살폭탄테러…최소 27명 사망",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "7시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224171000084",
+        "summary": "(하노이=연합뉴스) 박진형 특파원 = 이웃 나라 아프가니스탄과의 무력 충돌, 테러 공격이 잦은 파키스탄의 한 장례식장에서 자살 폭탄 테러로 최소..."
+      },
+      {
         "title": "싱가포르 버스 기사, 차 45대 충돌…2시간여 폭주끝 경찰에 사살",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "1시간 전",
+        "time": "9시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224158300084",
         "summary": "(하노이=연합뉴스) 박진형 특파원 = 싱가포르 시내에서 2시간 이상 버스로 '광란의 질주'를 벌여 차량 40여대를 들이받고 20여명을 다치게 한..."
       },
@@ -579,7 +570,7 @@
         "title": "미얀마 대통령 \"평화로운 성탄절 위해 반군과 36시간 일시휴전\"",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "2시간 전",
+        "time": "11시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224126100084",
         "summary": "(하노이=연합뉴스) 박진형 특파원 = 민 아웅 흘라잉 미얀마 대통령이 성탄절을 맞아 36시간 동안 휴전하겠다고 발표했다."
       },
@@ -587,7 +578,7 @@
         "title": "'사형선고' 방글라 전 총리, 26일 육로 귀국 계획…충돌 우려",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "5시간 전",
+        "time": "14시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224085000084",
         "summary": "(하노이=연합뉴스) 박진형 특파원 = 해외 도피 중 사형 선고를 받은 셰이크 하시나(79) 전 방글라데시 총리가 오는 26일 육로로 자진 귀국할..."
       }
@@ -654,11 +645,11 @@
     "shortTitle": "中, 대만 동부 해역",
     "live": {
       "headline": "中, 대만 동부 해역 2차 단속…\"日·필리핀이 권익 침해\"",
-      "time": "3시간 전",
+      "time": "12시간 전",
       "summary": [
         "[실시간 속보] 中, 대만 동부 해역 2차 단속…\"日·필리핀이 권익 침해\"",
         "(서울=연합뉴스) 이상현 기자 = 일본과 필리핀의 배타적경제수역(EEZ)·대륙붕 경계 획정 협상에 반발한 중국이 대만 동부 해역에서 두 번째 단...",
-        "발행: 3시간 전 (연합뉴스 국제)"
+        "발행: 12시간 전 (연합뉴스 국제)"
       ],
       "detail": "(서울=연합뉴스) 이상현 기자 = 일본과 필리핀의 배타적경제수역(EEZ)·대륙붕 경계 획정 협상에 반발한 중국이 대만 동부 해역에서 두 번째 단...",
       "sources": [
@@ -746,11 +737,11 @@
     "shortTitle": "싱가포르 버스 기사, 차",
     "live": {
       "headline": "싱가포르 버스 기사, 차 45대 충돌…2시간여 폭주끝 경찰에 사살",
-      "time": "1시간 전",
+      "time": "9시간 전",
       "summary": [
         "[실시간 속보] 싱가포르 버스 기사, 차 45대 충돌…2시간여 폭주끝 경찰에 사살",
         "(하노이=연합뉴스) 박진형 특파원 = 싱가포르 시내에서 2시간 이상 버스로 '광란의 질주'를 벌여 차량 40여대를 들이받고 20여명을 다치게 한...",
-        "발행: 1시간 전 (연합뉴스 국제)"
+        "발행: 9시간 전 (연합뉴스 국제)"
       ],
       "detail": "(하노이=연합뉴스) 박진형 특파원 = 싱가포르 시내에서 2시간 이상 버스로 '광란의 질주'를 벌여 차량 40여대를 들이받고 20여명을 다치게 한...",
       "sources": [
@@ -780,15 +771,23 @@
         "title": "싱가포르, 엔비디아 칩 밀수 의혹 관련 메가스피드 기소",
         "category": "경제·테크",
         "media": "연합뉴스 국제",
-        "time": "2시간 전",
+        "time": "11시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224135800009",
         "summary": "(서울=연합뉴스) 박상돈 기자 = 싱가포르 당국이 엔비디아의 인공지능(AI) 반도체 밀수 의혹과 관련해 메가스피드를 기소한다."
+      },
+      {
+        "title": "싱가포르 버스 기사, 차 45대 충돌…2시간여 폭주끝 경찰에 사살 - 연합뉴스",
+        "category": "정치·외교",
+        "media": "구글 뉴스 세계",
+        "time": "9시간 전",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GbHNJNnZlMVhNMzlIS3ZLUGhlR3dBSmtTNXRodW1SM01WTmVtbjdMNS1BaVozRTJYaVN6cVhWdVpaYXU0ekU4RjVaVE5NMEhyZEhTa1NwNHJnV2_SAWBBVV95cUxPeTdlOURleERVWWhkRUFDbTFLTDdVaHljX2V4OF82bzZqMXpTZXJkYV9NRTdTbHQzazhuWkNBeDFoem9WX0hySUc1UXJSNWxiZzRhUERvMDBFRTJmWUpsMWY?oc=5",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GbHNJNnZlMVhNMzlIS3ZLUG..."
       },
       {
         "title": "싱가포르, ’엔비디아 칩 밀수 의혹’ 메가스피드 기소 - 연합뉴스TV",
         "category": "정치·외교",
         "media": "구글 뉴스 비즈니스",
-        "time": "2시간 전",
+        "time": "11시간 전",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DM1gxeVFvVVcxdnFEZXJrN0lnRjZwUFY4RUZjRGJfeVFwczlBTnM3SFF4UXNIZEYyamtzRm9pQzRDemJGamgyRmd3VHU4UWNPZ0xfVm1OZ3RVVm1WZGJzWjAtWm5BTkU?oc=5",
         "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DM1gxeVFvVVcxdnFEZXJrN0..."
       }
@@ -796,43 +795,43 @@
   },
   {
     "id": "issue-pk",
-    "category": "economy",
-    "categoryName": "경제·테크",
-    "color": "#ef4444",
+    "category": "politics",
+    "categoryName": "정치·외교",
+    "color": "#3b82f6",
     "country": "파키스탄 (이슬라마바드)",
     "flag": "🇵🇰",
     "lat": 33.7,
     "lng": 73,
     "dx": 20,
     "dy": -35,
-    "title": "파키스탄 IMF 구제금융 이행과 경제 재건 과제",
-    "shortTitle": "파키스탄 경제안정화",
+    "title": "파키스탄 장례식장서 자살폭탄테러…최소 27명 사망",
+    "shortTitle": "파키스탄 장례식장서",
     "live": {
-      "headline": "파키스탄 IMF 구제금융 이행과 경제 재건 과제",
-      "time": "글로벌 모니터링",
+      "headline": "파키스탄 장례식장서 자살폭탄테러…최소 27명 사망",
+      "time": "7시간 전",
       "summary": [
-        "파키스탄 주요 경제·안보 핵심 현안 지속 모니터링",
-        "글로벌 공급망 및 국제 정세 파급 효과 분석",
-        "주요 외신 및 국제기구 정책 대응 동향"
+        "[실시간 속보] 파키스탄 장례식장서 자살폭탄테러…최소 27명 사망",
+        "(하노이=연합뉴스) 박진형 특파원 = 이웃 나라 아프가니스탄과의 무력 충돌, 테러 공격이 잦은 파키스탄의 한 장례식장에서 자살 폭탄 테러로 최소...",
+        "발행: 7시간 전 (연합뉴스 국제)"
       ],
-      "detail": "파키스탄 (이슬라마바드) 관련 주요 정책과 경제 동향을 24시간 실시간 모니터링하고 있습니다.",
+      "detail": "(하노이=연합뉴스) 박진형 특파원 = 이웃 나라 아프가니스탄과의 무력 충돌, 테러 공격이 잦은 파키스탄의 한 장례식장에서 자살 폭탄 테러로 최소...",
       "sources": [
         {
-          "title": "파키스탄 (이슬라마바드) 공식 현안 브리핑",
-          "url": "https://news.google.com",
-          "media": "글로벌 외신 종합"
+          "title": "파키스탄 장례식장서 자살폭탄테러…최소 27명 사망",
+          "url": "https://www.yna.co.kr/view/AKR20261224171000084",
+          "media": "연합뉴스 국제"
         }
       ]
     },
     "deepDive": {
-      "headline": "파키스탄 핵심 지정학적 리포트",
-      "tag": "심층 기획",
+      "headline": "파키스탄 주요 현안 심층 분석 및 지정학적 리포트",
+      "tag": "글로벌 심층 브리핑",
       "summary": [
-        "지역 안보 및 통상 협력 현황",
-        "글로벌 원자재 및 에너지 수급 동향",
-        "향후 정책 전망과 리스크 관리"
+        "파키스탄 관련 대외 통상 및 안보 파급 효과 점검",
+        "동아시아 및 글로벌 공급망에 미치는 영향 분석",
+        "주요 정책 당국 및 국제기구 대응 동향 모니터링"
       ],
-      "detail": "파키스탄 (이슬라마바드)의 전략적 위치와 경제적 영향력에 대한 분석 리포트입니다."
+      "detail": "파키스탄 (이슬라마바드) 관련 최신 동향은 글로벌 경제 및 안보 구도에 중대한 영향을 미치고 있습니다."
     },
     "countryAliases": [
       "Pakistan",
@@ -1035,21 +1034,21 @@
     "lng": -77,
     "dx": 50,
     "dy": -30,
-    "title": "이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
-    "shortTitle": "이란 혁명수비대 호르무즈",
+    "title": "美, 저강도 군사훈련 2건서 '동맹국' 캐나다 배제",
+    "shortTitle": "美, 저강도 군사훈련",
     "live": {
-      "headline": "이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
-      "time": "1시간 전",
+      "headline": "美, 저강도 군사훈련 2건서 '동맹국' 캐나다 배제",
+      "time": "4분 전",
       "summary": [
-        "[실시간 속보] 이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
-        "(카이로=연합뉴스) 김상훈 특파원 = 이란 이슬람혁명수비대(IRGC)는 24일(현지시간) 호르무즈 해협에서 미군의 자율운항 무인수상정(USV) ...",
-        "발행: 1시간 전 (연합뉴스 국제)"
+        "[실시간 속보] 美, 저강도 군사훈련 2건서 '동맹국' 캐나다 배제",
+        "(뉴욕=연합뉴스) 김연숙 특파원 = 미국 국방부가 자국 주도의 군사훈련에서 동맹국인 캐나다를 잇달아 배제한 것으로 확인됐다.",
+        "발행: 4분 전 (연합뉴스 국제)"
       ],
-      "detail": "(카이로=연합뉴스) 김상훈 특파원 = 이란 이슬람혁명수비대(IRGC)는 24일(현지시간) 호르무즈 해협에서 미군의 자율운항 무인수상정(USV) ...",
+      "detail": "(뉴욕=연합뉴스) 김연숙 특파원 = 미국 국방부가 자국 주도의 군사훈련에서 동맹국인 캐나다를 잇달아 배제한 것으로 확인됐다.",
       "sources": [
         {
-          "title": "이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
-          "url": "https://www.yna.co.kr/view/AKR20261224148400079",
+          "title": "美, 저강도 군사훈련 2건서 '동맹국' 캐나다 배제",
+          "url": "https://www.yna.co.kr/view/AKR20261225003400072",
           "media": "연합뉴스 국제"
         }
       ]
@@ -1072,44 +1071,44 @@
     ],
     "relatedNews": [
       {
-        "title": "트럼프, 쿠바 공습카드 만지작…지도부 암살작전도 검토",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "1시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224144400009",
-        "summary": "(서울=연합뉴스) 곽민서 기자 = 도널드 트럼프 미국 대통령이 쿠바 정권을 겨냥해 압박을 최고조로 끌어올리면서 군사 타격부터 지도부 암살까지 다..."
-      },
-      {
-        "title": "中외교부 \"美반도체법안, 미중 무역합의 심각 위배…시행말아야\"",
+        "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감",
         "category": "경제·테크",
         "media": "연합뉴스 국제",
-        "time": "1시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224144500083",
-        "summary": "(베이징=연합뉴스) 정성조 특파원 = 중국 외교부는 미국 의회의 반도체 수출 통제 강화 입법이 미중 양국의 무역 휴전 합의에 어긋나는 것이라며 ..."
+        "time": "11분 전",
+        "url": "https://www.yna.co.kr/view/AKR20261225004100072",
+        "summary": "(뉴욕=연합뉴스) 김연숙 특파원 = 24일(현지시간) 미국 뉴욕증시는 '산타 랠리' 기대감 속에 일제히 상승 마감했다."
       },
       {
-        "title": "[영상] 주유 중인 남성에 테이저건 쏘자 불길…美경찰 '화들짝'",
+        "title": "美 \"한미외교장관, 동맹현대화·日과 3자협력·北비핵화 논의\"",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "22분 전",
+        "url": "https://www.yna.co.kr/view/AKR20261225003100071",
+        "summary": "(워싱턴=연합뉴스) 백나리 특파원 = 미국 국무부는 한미 외교장관이 동맹의 현대화와 북한 비핵화, 일본과의 3자 협력 강화를 논의했다고 밝혔다."
+      },
+      {
+        "title": "트럼프 \"칩 수출통제법안에 거부권 행사 안 하고 서명할 것\"",
+        "category": "경제·테크",
+        "media": "연합뉴스 국제",
+        "time": "24분 전",
+        "url": "https://www.yna.co.kr/view/AKR20261225003600071",
+        "summary": "(워싱턴=연합뉴스) 박성민 특파원 = 도널드 트럼프 미국 대통령이 24일(현지시간) 미 연방의회를 만장일치로 통과한 대(對)중국 반도체 수출통제..."
+      },
+      {
+        "title": "美 경유가격 갤런당 5달러 아래로…7월 이후 처음",
+        "category": "경제·테크",
+        "media": "연합뉴스 국제",
+        "time": "2시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261225001500072",
+        "summary": "(뉴욕=연합뉴스) 김연숙 특파원 = 미국 내 경유(디젤) 소매 평균가격이 지난 7월 이후 처음으로 갤런당 5달러 아래로 내려앉았다."
+      },
+      {
+        "title": "백악관에 CIA 험담한 트럼프 충성파…CIA 국장 \"널 파멸시킬 것\"",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
         "time": "2시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224122300704",
-        "summary": "(서울=연합뉴스) 미국에서 주유 중이던 남성이 경찰관과 실랑이를 벌이다 테이저건을 맞고 몸에 불이 붙는 사고가 발생했습니다. 경찰관의 보디캠 영..."
-      },
-      {
-        "title": "트럼프 \"이란 타격 급한일 아냐\"…아이젠코트 만난뒤 신중 기류",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "2시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224126500009",
-        "summary": "(서울=연합뉴스) 현영복 기자 = 도널드 트럼프 미국 대통령은 23일(현지시간) 이란에 대한 군사작전 재개를 여전히 검토 중이지만 급하게 결정할..."
-      },
-      {
-        "title": "中, '미국의 WTO 의무 위반' 보고서 공개…\"공급망 교란\"",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "3시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224107600009",
-        "summary": "(서울=연합뉴스) 이상현 기자 = 미국과 중국이 가까스로 '무역 휴전' 연장에 합의한 가운데, 중국 상무부가 연례 보고서를 통해 미국의 보호무역..."
+        "url": "https://www.yna.co.kr/view/AKR20261225001200071",
+        "summary": "(워싱턴=연합뉴스) 박성민 특파원 = 도널드 트럼프 미국 행정부 고위 당국자 사이에서 공개적 충돌이 또 발생했다."
       }
     ]
   },
@@ -1124,21 +1123,21 @@
     "lng": -122.1,
     "dx": -70,
     "dy": 20,
-    "title": "싱가포르, 엔비디아 칩 밀수 의혹 관련 메가스피드 기소",
-    "shortTitle": "싱가포르, 엔비디아 칩",
+    "title": "메타 AI안경 네덜란드서 판매 중단 명령…\"사생활 침해 우려\"(종합)",
+    "shortTitle": "메타 AI안경 네덜란드서",
     "live": {
-      "headline": "싱가포르, 엔비디아 칩 밀수 의혹 관련 메가스피드 기소",
+      "headline": "메타 AI안경 네덜란드서 판매 중단 명령…\"사생활 침해 우려\"(종합)",
       "time": "2시간 전",
       "summary": [
-        "[실시간 속보] 싱가포르, 엔비디아 칩 밀수 의혹 관련 메가스피드 기소",
-        "(서울=연합뉴스) 박상돈 기자 = 싱가포르 당국이 엔비디아의 인공지능(AI) 반도체 밀수 의혹과 관련해 메가스피드를 기소한다.",
+        "[실시간 속보] 메타 AI안경 네덜란드서 판매 중단 명령…\"사생활 침해 우려\"(종합)",
+        "(브뤼셀=연합뉴스) 현윤경 특파원 = 네덜란드 법원이 미국 빅테크 메타에 스마트 안경 판매를 즉각 중단할 것을 명령했다. 이 기기가 은밀한 촬영...",
         "발행: 2시간 전 (연합뉴스 국제)"
       ],
-      "detail": "(서울=연합뉴스) 박상돈 기자 = 싱가포르 당국이 엔비디아의 인공지능(AI) 반도체 밀수 의혹과 관련해 메가스피드를 기소한다.",
+      "detail": "(브뤼셀=연합뉴스) 현윤경 특파원 = 네덜란드 법원이 미국 빅테크 메타에 스마트 안경 판매를 즉각 중단할 것을 명령했다. 이 기기가 은밀한 촬영...",
       "sources": [
         {
-          "title": "싱가포르, 엔비디아 칩 밀수 의혹 관련 메가스피드 기소",
-          "url": "https://www.yna.co.kr/view/AKR20261224135800009",
+          "title": "메타 AI안경 네덜란드서 판매 중단 명령…\"사생활 침해 우려\"(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261224171451098",
           "media": "연합뉴스 국제"
         }
       ]
@@ -1161,10 +1160,26 @@
     ],
     "relatedNews": [
       {
+        "title": "네덜란드, 메타에 스마트안경 판매 중지 명령…\"사생활 침해\"",
+        "category": "경제·테크",
+        "media": "연합뉴스 국제",
+        "time": "6시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224171400098",
+        "summary": "(브뤼셀=연합뉴스) 현윤경 특파원 = 네덜란드 법원이 미국 빅테크 메타에 스마트 안경 판매를 즉각 중단할 것을 명령했다. 이 기기가 은밀한 촬영..."
+      },
+      {
+        "title": "싱가포르, 엔비디아 칩 밀수 의혹 관련 메가스피드 기소",
+        "category": "경제·테크",
+        "media": "연합뉴스 국제",
+        "time": "11시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224135800009",
+        "summary": "(서울=연합뉴스) 박상돈 기자 = 싱가포르 당국이 엔비디아의 인공지능(AI) 반도체 밀수 의혹과 관련해 메가스피드를 기소한다."
+      },
+      {
         "title": "오픈AI, '스스로 시쓰고 노래짓는' 실험용 AI 내부 사용 재개",
         "category": "경제·테크",
         "media": "연합뉴스 국제",
-        "time": "3시간 전",
+        "time": "11시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224125300009",
         "summary": "(서울=연합뉴스) 황정우 기자 = 오픈AI는 더욱 엄격한 조건 아래 실험용 인공지능(AI) 모델 EIM1의 내부 사용을 재개하기로 결정했다고 2..."
       },
@@ -1172,75 +1187,59 @@
         "title": "'빅쇼트' 마이클 버리, 엔비디아 팔고 브로드컴 매수",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "4시간 전",
+        "time": "12시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224104900009",
         "summary": "(서울=연합뉴스) 정주호 기자 = 영화 '빅쇼트'의 실제 모델인 헤지펀드 매니저 마이클 버리가 엔비디아 주식을 전량 매도한 지 이틀 만에 브로드..."
       },
       {
-        "title": "日기상청 \"아이폰 날씨 앱 무허가 업무 해당\"…애플, 허가 추진",
-        "category": "경제·테크",
-        "media": "연합뉴스 국제",
-        "time": "9시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224044100009",
-        "summary": "(서울=연합뉴스) 최이락 기자 = 미국 정보기술(IT) 대기업 애플이 아이폰 앱 등을 통해 일본에서 제공하는 날씨 예보 서비스가 무허가 예보 업..."
-      },
-      {
-        "title": "오픈AI에 상장 압박…\"내년 컴퓨팅 비용만 120조원\"",
-        "category": "경제·테크",
-        "media": "연합뉴스 국제",
-        "time": "9시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224046400009",
-        "summary": "(서울=연합뉴스) 정주호 기자 = 오픈AI가 내년 컴퓨팅 비용으로만 최소 900억달러(약 120조4천억원)를 지출할 수 있다는 분석이 나왔다. ..."
-      },
-      {
-        "title": "\"이란, 엔비디아 칩 탑재한 드론으로 미군 공격했다\" - 조선일보",
+        "title": "싱가포르, ’엔비디아 칩 밀수 의혹’ 메가스피드 기소 - 연합뉴스TV",
         "category": "정치·외교",
-        "media": "구글 뉴스 세계",
-        "time": "1일 전",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOVRhZnY1R01nS05mZkVOMmFhTmRMdW5xV1R1NkNOLTVaY0xIc0xmOW5saEw1YW5OdEtqT1FqWmJjWk9KUTYwc1E0cVktZjB4TEwxSkxwMXNINnd3bi15eHMzd2ROWmtqNTVmMTQwWXYxOVM3WWNPemVEOXM3THBNZEk0MnpOWlhlVDhIcFJqV1NWX3VlLU90T2hZUkg0QQ?oc=5",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOOVRhZnY1R01nS05mZkVOMm..."
+        "media": "구글 뉴스 비즈니스",
+        "time": "11시간 전",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DM1gxeVFvVVcxdnFEZXJrN0lnRjZwUFY4RUZjRGJfeVFwczlBTnM3SFF4UXNIZEYyamtzRm9pQzRDemJGamgyRmd3VHU4UWNPZ0xfVm1OZ3RVVm1WZGJzWjAtWm5BTkU?oc=5",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DM1gxeVFvVVcxdnFEZXJrN0..."
       }
     ]
   },
   {
     "id": "issue-ca",
-    "category": "economy",
-    "categoryName": "경제·테크",
-    "color": "#ef4444",
+    "category": "politics",
+    "categoryName": "정치·외교",
+    "color": "#3b82f6",
     "country": "캐나다 (오타와)",
     "flag": "🇨🇦",
     "lat": 45.4,
     "lng": -75.7,
     "dx": 15,
     "dy": -55,
-    "title": "캐나다 주택시장 규제 완화와 북미 광물 공급망 협력",
-    "shortTitle": "캐나다 핵심공급망",
+    "title": "美, 저강도 군사훈련 2건서 '동맹국' 캐나다 배제",
+    "shortTitle": "美, 저강도 군사훈련",
     "live": {
-      "headline": "캐나다 주택시장 규제 완화와 북미 광물 공급망 협력",
-      "time": "글로벌 모니터링",
+      "headline": "美, 저강도 군사훈련 2건서 '동맹국' 캐나다 배제",
+      "time": "4분 전",
       "summary": [
-        "캐나다 주요 경제·안보 핵심 현안 지속 모니터링",
-        "글로벌 공급망 및 국제 정세 파급 효과 분석",
-        "주요 외신 및 국제기구 정책 대응 동향"
+        "[실시간 속보] 美, 저강도 군사훈련 2건서 '동맹국' 캐나다 배제",
+        "(뉴욕=연합뉴스) 김연숙 특파원 = 미국 국방부가 자국 주도의 군사훈련에서 동맹국인 캐나다를 잇달아 배제한 것으로 확인됐다.",
+        "발행: 4분 전 (연합뉴스 국제)"
       ],
-      "detail": "캐나다 (오타와) 관련 주요 정책과 경제 동향을 24시간 실시간 모니터링하고 있습니다.",
+      "detail": "(뉴욕=연합뉴스) 김연숙 특파원 = 미국 국방부가 자국 주도의 군사훈련에서 동맹국인 캐나다를 잇달아 배제한 것으로 확인됐다.",
       "sources": [
         {
-          "title": "캐나다 (오타와) 공식 현안 브리핑",
-          "url": "https://news.google.com",
-          "media": "글로벌 외신 종합"
+          "title": "美, 저강도 군사훈련 2건서 '동맹국' 캐나다 배제",
+          "url": "https://www.yna.co.kr/view/AKR20261225003400072",
+          "media": "연합뉴스 국제"
         }
       ]
     },
     "deepDive": {
-      "headline": "캐나다 핵심 지정학적 리포트",
-      "tag": "심층 기획",
+      "headline": "캐나다 주요 현안 심층 분석 및 지정학적 리포트",
+      "tag": "글로벌 심층 브리핑",
       "summary": [
-        "지역 안보 및 통상 협력 현황",
-        "글로벌 원자재 및 에너지 수급 동향",
-        "향후 정책 전망과 리스크 관리"
+        "캐나다 관련 대외 통상 및 안보 파급 효과 점검",
+        "동아시아 및 글로벌 공급망에 미치는 영향 분석",
+        "주요 정책 당국 및 국제기구 대응 동향 모니터링"
       ],
-      "detail": "캐나다 (오타와)의 전략적 위치와 경제적 영향력에 대한 분석 리포트입니다."
+      "detail": "캐나다 (오타와) 관련 최신 동향은 글로벌 경제 및 안보 구도에 중대한 영향을 미치고 있습니다."
     },
     "countryAliases": [
       "Canada",
@@ -1305,21 +1304,21 @@
     "lng": -47.9,
     "dx": 50,
     "dy": 25,
-    "title": "브라질 고립 아와족 공식 접촉·이주 제안…교사단체는 반대 - 유스연합",
-    "shortTitle": "브라질 고립 아와족 공식",
+    "title": "썰매 대신 배 타고 아마존 누빈 산타…28년째 오지 찾는 이유는 - 연합뉴스TV",
+    "shortTitle": "썰매 대신 배 타고",
     "live": {
-      "headline": "브라질 고립 아와족 공식 접촉·이주 제안…교사단체는 반대 - 유스연합",
-      "time": "13시간 전",
+      "headline": "썰매 대신 배 타고 아마존 누빈 산타…28년째 오지 찾는 이유는 - 연합뉴스TV",
+      "time": "1일 전",
       "summary": [
-        "[실시간 속보] 브라질 고립 아와족 공식 접촉·이주 제안…교사단체는 반대 - 유스연합",
-        "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRM0FUZlZyekxfUGExbmZ5QU5fX3JwN0ZhQXVwWElVNWhXNEtX",
-        "발행: 13시간 전 (구글 뉴스 세계)"
+        "[실시간 속보] 썰매 대신 배 타고 아마존 누빈 산타…28년째 오지 찾는 이유는 - 연합뉴스TV",
+        "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IcENHY3dwanBkeEJ1UloxM3NPV3pNZ0p0anhWR2hkTVJvVGgy",
+        "발행: 1일 전 (구글 뉴스 세계)"
       ],
-      "detail": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRM0FUZlZyekxfUGExbmZ5QU5fX3JwN0ZhQXVwWElVNWhXNEtXWVhER2dHNDJlR1NZcjFXT05SWlhHWmtHaDlZVEdOcVQ4cGQ5NDA4?oc=5\" target=\"_bl",
+      "detail": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IcENHY3dwanBkeEJ1UloxM3NPV3pNZ0p0anhWR2hkTVJvVGgyaVliVDUzZkp5ZEk1V2hkem8wLS1yTWxqSENfWjN5a3M1MkVfZEd6MTdnRHV4cjBBTy10UW",
       "sources": [
         {
-          "title": "브라질 고립 아와족 공식 접촉·이주 제안…교사단체는 반대 - 유스연합",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRM0FUZlZyekxfUGExbmZ5QU5fX3JwN0ZhQXVwWElVNWhXNEtXWVhER2dHNDJlR1NZcjFXT05SWlhHWmtHaDlZVEdOcVQ4cGQ5NDA4?oc=5",
+          "title": "썰매 대신 배 타고 아마존 누빈 산타…28년째 오지 찾는 이유는 - 연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IcENHY3dwanBkeEJ1UloxM3NPV3pNZ0p0anhWR2hkTVJvVGgyaVliVDUzZkp5ZEk1V2hkem8wLS1yTWxqSENfWjN5a3M1MkVfZEd6MTdnRHV4cjBBTy10UWY3WDZBR2M?oc=5",
           "media": "구글 뉴스 세계"
         }
       ]
@@ -1338,16 +1337,7 @@
       "Brazil",
       "BR"
     ],
-    "relatedNews": [
-      {
-        "title": "썰매 대신 배 타고 아마존 누빈 산타…28년째 오지 찾는 이유는 - 연합뉴스TV",
-        "category": "정치·외교",
-        "media": "구글 뉴스 비즈니스",
-        "time": "1일 전",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IcENHY3dwanBkeEJ1UloxM3NPV3pNZ0p0anhWR2hkTVJvVGgyaVliVDUzZkp5ZEk1V2hkem8wLS1yTWxqSENfWjN5a3M1MkVfZEd6MTdnRHV4cjBBTy10UWY3WDZBR2M?oc=5",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IcENHY3dwanBkeEJ1UloxM3..."
-      }
-    ]
+    "relatedNews": []
   },
   {
     "id": "issue-ar",
@@ -1489,43 +1479,43 @@
   },
   {
     "id": "issue-pe",
-    "category": "politics",
-    "categoryName": "정치·외교",
-    "color": "#3b82f6",
+    "category": "economy",
+    "categoryName": "경제·테크",
+    "color": "#ef4444",
     "country": "페루 (리마)",
     "flag": "🇵🇪",
     "lat": -12,
     "lng": -77,
     "dx": -55,
     "dy": 15,
-    "title": "페루 산사태에 버스 전복… 최소 54명 사망 - 서울신문",
-    "shortTitle": "페루 산사태에 버스 전복",
+    "title": "페루 메가 항만 창카이항 개장과 태평양 무역 회랑",
+    "shortTitle": "페루 메가항만 무역",
     "live": {
-      "headline": "페루 산사태에 버스 전복… 최소 54명 사망 - 서울신문",
-      "time": "37분 전",
+      "headline": "페루 메가 항만 창카이항 개장과 태평양 무역 회랑",
+      "time": "글로벌 모니터링",
       "summary": [
-        "[실시간 속보] 페루 산사태에 버스 전복… 최소 54명 사망 - 서울신문",
-        "<ol><li><a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxObHpPeHJGU2t0MXRFTHJjenVNY1ItMURTX2FHbzYz",
-        "발행: 37분 전 (구글 뉴스 세계)"
+        "페루 주요 경제·안보 핵심 현안 지속 모니터링",
+        "글로벌 공급망 및 국제 정세 파급 효과 분석",
+        "주요 외신 및 국제기구 정책 대응 동향"
       ],
-      "detail": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxObHpPeHJGU2t0MXRFTHJjenVNY1ItMURTX2FHbzYzNTZITUhTbFVuLVJ0UVdyeVFOUm4wYXRyMmNBeExZekRRVEM2ZjZ2WGtldGdVa1ZkMm9EbX",
+      "detail": "페루 (리마) 관련 주요 정책과 경제 동향을 24시간 실시간 모니터링하고 있습니다.",
       "sources": [
         {
-          "title": "페루 산사태에 버스 전복… 최소 54명 사망 - 서울신문",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObHpPeHJGU2t0MXRFTHJjenVNY1ItMURTX2FHbzYzNTZITUhTbFVuLVJ0UVdyeVFOUm4wYXRyMmNBeExZekRRVEM2ZjZ2WGtldGdVa1ZkMm9EbXhUdWptMUJHMkRMYllJT1dtSl95ZFR4YkFwVjJSWDhrTThYX1lYRHdJVnhTUQ?oc=5",
-          "media": "구글 뉴스 세계"
+          "title": "페루 (리마) 공식 현안 브리핑",
+          "url": "https://news.google.com",
+          "media": "글로벌 외신 종합"
         }
       ]
     },
     "deepDive": {
-      "headline": "페루 주요 현안 심층 분석 및 지정학적 리포트",
-      "tag": "글로벌 심층 브리핑",
+      "headline": "페루 핵심 지정학적 리포트",
+      "tag": "심층 기획",
       "summary": [
-        "페루 관련 대외 통상 및 안보 파급 효과 점검",
-        "동아시아 및 글로벌 공급망에 미치는 영향 분석",
-        "주요 정책 당국 및 국제기구 대응 동향 모니터링"
+        "지역 안보 및 통상 협력 현황",
+        "글로벌 원자재 및 에너지 수급 동향",
+        "향후 정책 전망과 리스크 관리"
       ],
-      "detail": "페루 (리마) 관련 최신 동향은 글로벌 경제 및 안보 구도에 중대한 영향을 미치고 있습니다."
+      "detail": "페루 (리마)의 전략적 위치와 경제적 영향력에 대한 분석 리포트입니다."
     },
     "countryAliases": [
       "Peru",
@@ -1535,30 +1525,30 @@
   },
   {
     "id": "issue-ru",
-    "category": "politics",
-    "categoryName": "정치·외교",
-    "color": "#3b82f6",
+    "category": "environment",
+    "categoryName": "환경·재난",
+    "color": "#10b981",
     "country": "러시아 (모스크바)",
     "flag": "🇷🇺",
     "lat": 55.7,
     "lng": 37.6,
     "dx": 70,
     "dy": -45,
-    "title": "[인터뷰] 고이즈미 日방위상 \"북러협력 심각한 우려…韓과 드론 등 협력\"",
-    "shortTitle": "고이즈미 日방위상",
+    "title": "WHO 전문가들 \"중국 메르스, 카자흐 낙타 바이러스와 유전적 유사\"",
+    "shortTitle": "WHO 전문가들 중국",
     "live": {
-      "headline": "[인터뷰] 고이즈미 日방위상 \"북러협력 심각한 우려…韓과 드론 등 협력\"",
-      "time": "3시간 전",
+      "headline": "WHO 전문가들 \"중국 메르스, 카자흐 낙타 바이러스와 유전적 유사\"",
+      "time": "56분 전",
       "summary": [
-        "[실시간 속보] [인터뷰] 고이즈미 日방위상 \"북러협력 심각한 우려…韓과 드론 등 협력\"",
-        "(도쿄=연합뉴스) 조성미 특파원 = 고이즈미 신지로 일본 방위상은 러시아와 북한 간의 군사 협력이 우크라이나 정세뿐 아니라 한국을 포함한 일본 ...",
-        "발행: 3시간 전 (연합뉴스 국제)"
+        "[실시간 속보] WHO 전문가들 \"중국 메르스, 카자흐 낙타 바이러스와 유전적 유사\"",
+        "(요하네스버그=연합뉴스) 나확진 특파원 = 세계보건기구(WHO) 전문가들이 최근 중국에서 발병한 중동호흡기증후군(MERS·메르스) 환자의 바이러...",
+        "발행: 56분 전 (연합뉴스 국제)"
       ],
-      "detail": "(도쿄=연합뉴스) 조성미 특파원 = 고이즈미 신지로 일본 방위상은 러시아와 북한 간의 군사 협력이 우크라이나 정세뿐 아니라 한국을 포함한 일본 ...",
+      "detail": "(요하네스버그=연합뉴스) 나확진 특파원 = 세계보건기구(WHO) 전문가들이 최근 중국에서 발병한 중동호흡기증후군(MERS·메르스) 환자의 바이러...",
       "sources": [
         {
-          "title": "[인터뷰] 고이즈미 日방위상 \"북러협력 심각한 우려…韓과 드론 등 협력\"",
-          "url": "https://www.yna.co.kr/view/AKR20261224104500073",
+          "title": "WHO 전문가들 \"중국 메르스, 카자흐 낙타 바이러스와 유전적 유사\"",
+          "url": "https://www.yna.co.kr/view/AKR20261225003000099",
           "media": "연합뉴스 국제"
         }
       ]
@@ -1580,44 +1570,44 @@
     ],
     "relatedNews": [
       {
-        "title": "블룸버그 \"北 대러 무기 공급 사실상 중단…드론 활용 증가 탓\"(종합)",
+        "title": "러, 일본인 15명 등 16명 무기한 입국금지…대러 제재 맞대응",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "3시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224081351009",
-        "summary": "(서울=연합뉴스) 이신영 곽민서 기자 = 우크라이나 전쟁 양상 변화로 북한의 대러시아 무기 공급이 사실상 중단됐다는 분석이 나왔다."
+        "time": "1시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261225001900108",
+        "summary": "(이스탄불=연합뉴스) 류미나 특파원 = 러시아가 일본의 대러 제재에 맞서 일본인 15명 등 16명의 러시아 입국을 무기한 금지했다."
       },
       {
-        "title": "[쇼츠] 러시아군 기지 쾅!…우크라산 탄도미사일 첫 타격 성공",
+        "title": "월리스 전 영국 국방, 러 군사법원서 '테러 혐의' 기소",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "2시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261225001700085",
+        "summary": "(런던=연합뉴스) 김지연 특파원 = 벤 월리스 전 영국 국방장관이 러시아 모스크바 군사법원에서 테러 행위를 지원한 혐의로 기소됐다고 일간 텔레그..."
+      },
+      {
+        "title": "美 경유가격 갤런당 5달러 아래로…7월 이후 처음",
+        "category": "경제·테크",
+        "media": "연합뉴스 국제",
+        "time": "2시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261225001500072",
+        "summary": "(뉴욕=연합뉴스) 김연숙 특파원 = 미국 내 경유(디젤) 소매 평균가격이 지난 7월 이후 처음으로 갤런당 5달러 아래로 내려앉았다."
+      },
+      {
+        "title": "\"백악관 연회장 공사중 과거 '美대통령 벙커' 위치 드러나\"",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "2시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261225000900071",
+        "summary": "(워싱턴=연합뉴스) 홍정규 특파원 = 도널드 트럼프 미국 대통령의 숙원사업인 백악관 동관 연회장 건설 공사로 과거 대통령들이 사용했던 벙커의 위..."
+      },
+      {
+        "title": "키이우 성탄절엔 '호두까기 인형'이 없다…러 작품 줄퇴출",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
         "time": "5시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224086500704",
-        "summary": "(서울=연합뉴스) 우크라이나가 자체 개발한 단거리 탄도미사일로 러시아군 목표물을 타격하는 데 성공했습니다."
-      },
-      {
-        "title": "블룸버그 \"北 대러 무기 공급 사실상 중단…드론 활용 증가 탓\"",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "6시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224081300009",
-        "summary": "(서울=연합뉴스) 이신영 기자 = 우크라이나 전쟁 양상 변화로 북한의 대러시아 무기 공급이 사실상 중단됐다는 분석이 나왔다."
-      },
-      {
-        "title": "[영상] 우크라 자체 탄도미사일 FP-7로 러군 첫 타격…\"100% 성공\"",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "7시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224077900704",
-        "summary": "(서울=연합뉴스) 우크라이나와 러시아가 성탄 휴전을 몇 시간 앞두고도 탄도미사일을 주고받으며 난타전을 벌였습니다."
-      },
-      {
-        "title": "러시아 공습으로 파손된 키이우 오페라극장서 성탄 발레 초연",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "8시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224050200009",
-        "summary": "(서울=연합뉴스) 이신영 기자 = 러시아의 공습으로 파손됐던 우크라이나 국립오페라 극장이 피격 3주 만에 성탄 발레 작품을 무대에 올린다."
+        "url": "https://www.yna.co.kr/view/AKR20261224173600109",
+        "summary": "(로마=연합뉴스) 민경락 특파원 = '호두까기 인형'은 매년 연말 전 세계 무대에 오르는 크리스마스 단골 작품이지만 우크라이나에서는 찾아보기 어..."
       }
     ]
   },
@@ -1632,21 +1622,21 @@
     "lng": 30.5,
     "dx": 55,
     "dy": -20,
-    "title": "[쇼츠] 러시아군 기지 쾅!…우크라산 탄도미사일 첫 타격 성공",
-    "shortTitle": "러시아군 기지",
+    "title": "키이우 성탄절엔 '호두까기 인형'이 없다…러 작품 줄퇴출",
+    "shortTitle": "키이우 성탄절엔 호두까기",
     "live": {
-      "headline": "[쇼츠] 러시아군 기지 쾅!…우크라산 탄도미사일 첫 타격 성공",
+      "headline": "키이우 성탄절엔 '호두까기 인형'이 없다…러 작품 줄퇴출",
       "time": "5시간 전",
       "summary": [
-        "[실시간 속보] [쇼츠] 러시아군 기지 쾅!…우크라산 탄도미사일 첫 타격 성공",
-        "(서울=연합뉴스) 우크라이나가 자체 개발한 단거리 탄도미사일로 러시아군 목표물을 타격하는 데 성공했습니다.",
+        "[실시간 속보] 키이우 성탄절엔 '호두까기 인형'이 없다…러 작품 줄퇴출",
+        "(로마=연합뉴스) 민경락 특파원 = '호두까기 인형'은 매년 연말 전 세계 무대에 오르는 크리스마스 단골 작품이지만 우크라이나에서는 찾아보기 어...",
         "발행: 5시간 전 (연합뉴스 국제)"
       ],
-      "detail": "(서울=연합뉴스) 우크라이나가 자체 개발한 단거리 탄도미사일로 러시아군 목표물을 타격하는 데 성공했습니다.",
+      "detail": "(로마=연합뉴스) 민경락 특파원 = '호두까기 인형'은 매년 연말 전 세계 무대에 오르는 크리스마스 단골 작품이지만 우크라이나에서는 찾아보기 어...",
       "sources": [
         {
-          "title": "[쇼츠] 러시아군 기지 쾅!…우크라산 탄도미사일 첫 타격 성공",
-          "url": "https://www.yna.co.kr/view/AKR20261224086500704",
+          "title": "키이우 성탄절엔 '호두까기 인형'이 없다…러 작품 줄퇴출",
+          "url": "https://www.yna.co.kr/view/AKR20261224173600109",
           "media": "연합뉴스 국제"
         }
       ]
@@ -1667,44 +1657,44 @@
     ],
     "relatedNews": [
       {
+        "title": "불안한 성탄 휴전…러·우크라, 서로 합의 위반 주장(종합)",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "5시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224162451109",
+        "summary": "(로마·모스크바=연합뉴스) 민경락 류미나 특파원 = 러시아와 우크라이나가 24일(현지시간) 성탄 휴전에 돌입하자마자 서로 휴전 합의를 위반했다고..."
+      },
+      {
+        "title": "불안한 성탄 휴전…러 \"우크라, 휴전 합의 위반\" 주장",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "8시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224162400109",
+        "summary": "(로마·모스크바=연합뉴스) 민경락 류미나 특파원 = 러시아와 우크라이나가 성탄 휴전에 돌입한 24일(현지시간) 러시아 측이 우크라이나가 휴전 합..."
+      },
+      {
+        "title": "[쇼츠] 러시아군 기지 쾅!…우크라산 탄도미사일 첫 타격 성공",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "13시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224086500704",
+        "summary": "(서울=연합뉴스) 우크라이나가 자체 개발한 단거리 탄도미사일로 러시아군 목표물을 타격하는 데 성공했습니다."
+      },
+      {
         "title": "[영상] 우크라 자체 탄도미사일 FP-7로 러군 첫 타격…\"100% 성공\"",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "7시간 전",
+        "time": "15시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224077900704",
         "summary": "(서울=연합뉴스) 우크라이나와 러시아가 성탄 휴전을 몇 시간 앞두고도 탄도미사일을 주고받으며 난타전을 벌였습니다."
       },
       {
-        "title": "러시아 공습으로 파손된 키이우 오페라극장서 성탄 발레 초연",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "8시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224050200009",
-        "summary": "(서울=연합뉴스) 이신영 기자 = 러시아의 공습으로 파손됐던 우크라이나 국립오페라 극장이 피격 3주 만에 성탄 발레 작품을 무대에 올린다."
-      },
-      {
-        "title": "트럼프 \"러·우크라, 성탄 휴전 충실한 이행 토대로 종전하길\"",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "9시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224045600071",
-        "summary": "(워싱턴=연합뉴스) 백나리 특파원 = 도널드 트럼프 미국 대통령은 우크라이나와 러시아의 성탄 휴전을 본인의 공로로 돌리면서 휴전 이행과 종전을 ..."
-      },
-      {
-        "title": "우크라·러시아, 48시간 성탄 휴전 돌입…새해에도 휴전",
-        "category": "정치·외교",
-        "media": "연합뉴스 국제",
-        "time": "10시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224019300009",
-        "summary": "(서울=연합뉴스) 이신영 기자 = 우크라이나와 러시아가 모스크바 시간으로 24일 0시 1분(한국시간 24일 오전 6시 1분)을 기해 48시간의 ..."
-      },
-      {
-        "title": "폴란드 \"러·벨라루스·우크라 접경 1200㎞ 전구간 드론 탐지망 둔다\" - 뉴스1",
+        "title": "러·우크라 성탄 휴전 맞아 전사자 시신 273구 맞교환 - 동아일보",
         "category": "정치·외교",
         "media": "구글 뉴스 세계",
-        "time": "59분 전",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zaDNQWEtsekNucklDcTJ0dkN2NjdoejBJaGJaOTYwVEU4MDk5OGpXU2hGVWxlVzAza3V0S0tHaEw5UkdjX0ZpLWUyQ0NKSzV6YU1J?oc=5",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zaDNQWEtsekNucklDcTJ0dk..."
+        "time": "2시간 전",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04QW9VRHdGUlZjQk5oengwMllSd3R0SkYzNVB0TEtDZFBJdW90cnpsZFNlYW4zbUhUNHFZVkNRRXM2ajFuVldWZEZsdEc4OU1zY0k4c3E1VUYxTU5aU0NyVjc2UGduT1N2cWRjVFk3aG5pRDDSAWZBVV95cUxQWkN3ZTdodHRVYTZab3hPSGdESU5wNEFFQTUyQWNWc0NwYXFrbTljOHNLUFRzS3RJSHdTSFBEdmU2MGhBYVJDemdMUnh2SjdfM01CYmJtcVdfQkdDdEpHazBnVm1lc2c?oc=5",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE04QW9VRHdGUlZjQk5oengwMl..."
       }
     ]
   },
@@ -1719,21 +1709,21 @@
     "lng": -0.1,
     "dx": -65,
     "dy": -30,
-    "title": "[영상] 英 최신 무인기 '프로텍터 RG1' 지중해 불시착…\"기술적 결함\"",
-    "shortTitle": "英 최신 무인기 프로텍터",
+    "title": "월리스 전 영국 국방, 러 군사법원서 '테러 혐의' 기소",
+    "shortTitle": "월리스 전 영국 국방,",
     "live": {
-      "headline": "[영상] 英 최신 무인기 '프로텍터 RG1' 지중해 불시착…\"기술적 결함\"",
-      "time": "1시간 전",
+      "headline": "월리스 전 영국 국방, 러 군사법원서 '테러 혐의' 기소",
+      "time": "2시간 전",
       "summary": [
-        "[실시간 속보] [영상] 英 최신 무인기 '프로텍터 RG1' 지중해 불시착…\"기술적 결함\"",
-        "(서울=연합뉴스) 영국 공군(RAF)의 최신 무인기 '프로텍터 RG1'(Protector RG1)이 중동 상공에서 작전 비행 도중 기술적 결함으...",
-        "발행: 1시간 전 (연합뉴스 국제)"
+        "[실시간 속보] 월리스 전 영국 국방, 러 군사법원서 '테러 혐의' 기소",
+        "(런던=연합뉴스) 김지연 특파원 = 벤 월리스 전 영국 국방장관이 러시아 모스크바 군사법원에서 테러 행위를 지원한 혐의로 기소됐다고 일간 텔레그...",
+        "발행: 2시간 전 (연합뉴스 국제)"
       ],
-      "detail": "(서울=연합뉴스) 영국 공군(RAF)의 최신 무인기 '프로텍터 RG1'(Protector RG1)이 중동 상공에서 작전 비행 도중 기술적 결함으...",
+      "detail": "(런던=연합뉴스) 김지연 특파원 = 벤 월리스 전 영국 국방장관이 러시아 모스크바 군사법원에서 테러 행위를 지원한 혐의로 기소됐다고 일간 텔레그...",
       "sources": [
         {
-          "title": "[영상] 英 최신 무인기 '프로텍터 RG1' 지중해 불시착…\"기술적 결함\"",
-          "url": "https://www.yna.co.kr/view/AKR20261224146800704",
+          "title": "월리스 전 영국 국방, 러 군사법원서 '테러 혐의' 기소",
+          "url": "https://www.yna.co.kr/view/AKR20261225001700085",
           "media": "연합뉴스 국제"
         }
       ]
@@ -1755,12 +1745,20 @@
     ],
     "relatedNews": [
       {
-        "title": "'다비도프' 노린 51조원 글로벌 담배업계 빅딜 막판",
+        "title": "[영상] 英 최신 무인기 '프로텍터 RG1' 지중해 불시착…\"기술적 결함\"",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
         "time": "10시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224025000009",
-        "summary": "(서울=연합뉴스) 정주호 기자 = '다비도프' 담배로 유명한 영국 임페리얼 브랜즈를 미국과 일본 업체가 함께 사들이는 51조원 규모의 글로벌 담..."
+        "url": "https://www.yna.co.kr/view/AKR20261224146800704",
+        "summary": "(서울=연합뉴스) 영국 공군(RAF)의 최신 무인기 '프로텍터 RG1'(Protector RG1)이 중동 상공에서 작전 비행 도중 기술적 결함으..."
+      },
+      {
+        "title": "'스페인판 철의 여인'…새 하원의장에 보수당 강경파 정치인",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "7시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224165600085",
+        "summary": "(런던=연합뉴스) 김지연 특파원 = 스페인 하원 의장으로 보수 성향 최대 다수당인 국민당(PP) 소속 카예타나 알바레스 데 톨레도(52) 의원이..."
       }
     ]
   },
@@ -1779,11 +1777,11 @@
     "shortTitle": "韓 천무 사들인 폴란드,",
     "live": {
       "headline": "韓 천무 사들인 폴란드, 독일 앞섰다…러시아 코앞에 로켓포 보내나 [밀리터리+] - 나우뉴스",
-      "time": "22시간 전",
+      "time": "1일 전",
       "summary": [
         "[실시간 속보] 韓 천무 사들인 폴란드, 독일 앞섰다…러시아 코앞에 로켓포 보내나 [밀리터리+] - 나우뉴스",
         "<ol><li><a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBKNXM0WnZSZWRkd1E4RnB1elJoRzZDNXl4SmhHZnJX",
-        "발행: 22시간 전 (구글 뉴스 세계)"
+        "발행: 1일 전 (구글 뉴스 세계)"
       ],
       "detail": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBKNXM0WnZSZWRkd1E4RnB1elJoRzZDNXl4SmhHZnJXSFBHN29WTTkyRHFUSDYxQjJWUXROeGkzNjNOazJlM2FpbzIxWU9oWmdTMzlZb28zRXJ6cF",
       "sources": [
@@ -1813,7 +1811,7 @@
         "title": "[이슈] 독일에서 레벨4 자율주행 시험 운행 들어가는 아우디 - 인벤",
         "category": "정치·외교",
         "media": "구글 뉴스 테크",
-        "time": "8시간 전",
+        "time": "16시간 전",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84ek1qTUhnM0JJclV0VDFMbV9PVVl2bTRYZGQ5aWxwTnhPM3IyamFvei1DdXhXUkxNaXBycmhEX3YyUzBIZnZ3eHhTWnhJTk5ONjdvQVR5VFBKSmtT?oc=5",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE84ek1qTUhnM0JJclV0VDFMbV9PVVl2bT..."
       }
@@ -1830,22 +1828,22 @@
     "lng": 2.3,
     "dx": -65,
     "dy": 15,
-    "title": "프랑스 대선 내년 4월 11·25일 실시…기존 일정 일주일 앞당겨 - 강원도민일보",
-    "shortTitle": "프랑스 대선 내년 4월",
+    "title": "마크롱, 이란 대통령에 \"프랑스 겨냥 적대행위 중단해야\"",
+    "shortTitle": "마크롱, 이란 대통령에",
     "live": {
-      "headline": "프랑스 대선 내년 4월 11·25일 실시…기존 일정 일주일 앞당겨 - 강원도민일보",
-      "time": "9시간 전",
+      "headline": "마크롱, 이란 대통령에 \"프랑스 겨냥 적대행위 중단해야\"",
+      "time": "3시간 전",
       "summary": [
-        "[실시간 속보] 프랑스 대선 내년 4월 11·25일 실시…기존 일정 일주일 앞당겨 - 강원도민일보",
-        "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vWUpQVGhPNXBvaHljWGZOdlpzbDc5R3FmaE1JZGV4",
-        "발행: 9시간 전 (구글 뉴스 세계)"
+        "[실시간 속보] 마크롱, 이란 대통령에 \"프랑스 겨냥 적대행위 중단해야\"",
+        "(파리=연합뉴스) 김정은 특파원 = 에마뉘엘 마크롱 프랑스 대통령은 24일(현지시간) 마수드 페제시키안 이란 대통령에게 프랑스에 대한 적대 행위...",
+        "발행: 3시간 전 (연합뉴스 국제)"
       ],
-      "detail": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vWUpQVGhPNXBvaHljWGZOdlpzbDc5R3FmaE1JZGV4NXdxY3RwRXp1S0JTQ3hkY3lNcm1HdlNyY1haN0Nnc3lJZ29hRkZCcnhkNkd5WXJIZk9ZWU",
+      "detail": "(파리=연합뉴스) 김정은 특파원 = 에마뉘엘 마크롱 프랑스 대통령은 24일(현지시간) 마수드 페제시키안 이란 대통령에게 프랑스에 대한 적대 행위...",
       "sources": [
         {
-          "title": "프랑스 대선 내년 4월 11·25일 실시…기존 일정 일주일 앞당겨 - 강원도민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vWUpQVGhPNXBvaHljWGZOdlpzbDc5R3FmaE1JZGV4NXdxY3RwRXp1S0JTQ3hkY3lNcm1HdlNyY1haN0Nnc3lJZ29hRkZCcnhkNkd5WXJIZk9ZWUwyNmZLMTFTZ2pwdU0?oc=5",
-          "media": "구글 뉴스 세계"
+          "title": "마크롱, 이란 대통령에 \"프랑스 겨냥 적대행위 중단해야\"",
+          "url": "https://www.yna.co.kr/view/AKR20261225000600081",
+          "media": "연합뉴스 국제"
         }
       ]
     },
@@ -1865,12 +1863,20 @@
     ],
     "relatedNews": [
       {
-        "title": "프랑스에서 기자 3만5천 명 정보 유출...유통업체도 해킹 피해 - YTN 사이언스",
+        "title": "프랑스, 성탄절·새해 앞두고 테러 경계 강화",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "7시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224168400081",
+        "summary": "(파리=연합뉴스) 김정은 특파원 = 프랑스가 성탄절과 새해를 앞두고 만일의 테러 위협에 대비해 경계를 강화하고 있다."
+      },
+      {
+        "title": "프랑스 대선 내년 4월 11·25일 실시…기존 일정 일주일 앞당겨 - 강원도민일보",
         "category": "정치·외교",
         "media": "구글 뉴스 세계",
-        "time": "7시간 전",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNThrS3ZKOUFMbWNuVnotc2lGSUJFV1ROaVoxRS1zaUFkM0NoeFhnUi1RVVQybHVZOUJYOEFycll4WVF2Q3hwbFlNa2k1TmtIcWJOeVMtVnhBY3Z1UFA1d3hsZzYtWFdtenpSWkJCcDJlTGlORGRfWUdqVC1nYmw0czVlU3lqWlptdnVNdQ?oc=5",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNNThrS3ZKOUFMbWNuVnotc2lGSUJFV1..."
+        "time": "18시간 전",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3anA1SENQQnI2T1Y4UkR3eWJEU210Y3EtenZfQThZRnItNWhWUDgwOVpUOVhwNXdfRUU0WnlUcEV0cXNtRjViYmFxTWhVb3NGZnZBZ2p2VTdwQ0NzMENVT2JFR0Y1X05n?oc=5",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3anA1SENQQnI2T1Y4UkR3eW..."
       }
     ]
   },
@@ -1920,10 +1926,34 @@
     ],
     "relatedNews": [
       {
+        "title": "키이우 성탄절엔 '호두까기 인형'이 없다…러 작품 줄퇴출",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "5시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224173600109",
+        "summary": "(로마=연합뉴스) 민경락 특파원 = '호두까기 인형'은 매년 연말 전 세계 무대에 오르는 크리스마스 단골 작품이지만 우크라이나에서는 찾아보기 어..."
+      },
+      {
+        "title": "불안한 성탄 휴전…러·우크라, 서로 합의 위반 주장(종합)",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "5시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224162451109",
+        "summary": "(로마·모스크바=연합뉴스) 민경락 류미나 특파원 = 러시아와 우크라이나가 24일(현지시간) 성탄 휴전에 돌입하자마자 서로 휴전 합의를 위반했다고..."
+      },
+      {
+        "title": "불안한 성탄 휴전…러 \"우크라, 휴전 합의 위반\" 주장",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "8시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224162400109",
+        "summary": "(로마·모스크바=연합뉴스) 민경락 류미나 특파원 = 러시아와 우크라이나가 성탄 휴전에 돌입한 24일(현지시간) 러시아 측이 우크라이나가 휴전 합..."
+      },
+      {
         "title": "[경제스냅] 카뱅, 글로벌 금융AI 학회서 '금융상황 예측 연구' 우수논문",
         "category": "경제·테크",
         "media": "연합뉴스 경제",
-        "time": "4시간 전",
+        "time": "13시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224100100002",
         "summary": "▲ 카카오뱅크[323410]는 지난달 14∼17일 이탈리아 밀라노에서 개최된 국제 금융 AI 학술대회 'ICAIF 2026'에서 우수 논문상인 ..."
       }
@@ -1931,43 +1961,43 @@
   },
   {
     "id": "issue-es",
-    "category": "economy",
-    "categoryName": "경제·테크",
-    "color": "#ef4444",
+    "category": "politics",
+    "categoryName": "정치·외교",
+    "color": "#3b82f6",
     "country": "스페인 (마드리드)",
     "flag": "🇪🇸",
     "lat": 40.4,
     "lng": -3.7,
     "dx": -65,
     "dy": 25,
-    "title": "스페인 주거권 위기 시위와 재생에너지 발전 비중 확대",
-    "shortTitle": "스페인 주거권·재생E",
+    "title": "'스페인판 철의 여인'…새 하원의장에 보수당 강경파 정치인",
+    "shortTitle": "스페인판 철의 여인새",
     "live": {
-      "headline": "스페인 주거권 위기 시위와 재생에너지 발전 비중 확대",
-      "time": "글로벌 모니터링",
+      "headline": "'스페인판 철의 여인'…새 하원의장에 보수당 강경파 정치인",
+      "time": "7시간 전",
       "summary": [
-        "스페인 주요 경제·안보 핵심 현안 지속 모니터링",
-        "글로벌 공급망 및 국제 정세 파급 효과 분석",
-        "주요 외신 및 국제기구 정책 대응 동향"
+        "[실시간 속보] '스페인판 철의 여인'…새 하원의장에 보수당 강경파 정치인",
+        "(런던=연합뉴스) 김지연 특파원 = 스페인 하원 의장으로 보수 성향 최대 다수당인 국민당(PP) 소속 카예타나 알바레스 데 톨레도(52) 의원이...",
+        "발행: 7시간 전 (연합뉴스 국제)"
       ],
-      "detail": "스페인 (마드리드) 관련 주요 정책과 경제 동향을 24시간 실시간 모니터링하고 있습니다.",
+      "detail": "(런던=연합뉴스) 김지연 특파원 = 스페인 하원 의장으로 보수 성향 최대 다수당인 국민당(PP) 소속 카예타나 알바레스 데 톨레도(52) 의원이...",
       "sources": [
         {
-          "title": "스페인 (마드리드) 공식 현안 브리핑",
-          "url": "https://news.google.com",
-          "media": "글로벌 외신 종합"
+          "title": "'스페인판 철의 여인'…새 하원의장에 보수당 강경파 정치인",
+          "url": "https://www.yna.co.kr/view/AKR20261224165600085",
+          "media": "연합뉴스 국제"
         }
       ]
     },
     "deepDive": {
-      "headline": "스페인 핵심 지정학적 리포트",
-      "tag": "심층 기획",
+      "headline": "스페인 주요 현안 심층 분석 및 지정학적 리포트",
+      "tag": "글로벌 심층 브리핑",
       "summary": [
-        "지역 안보 및 통상 협력 현황",
-        "글로벌 원자재 및 에너지 수급 동향",
-        "향후 정책 전망과 리스크 관리"
+        "스페인 관련 대외 통상 및 안보 파급 효과 점검",
+        "동아시아 및 글로벌 공급망에 미치는 영향 분석",
+        "주요 정책 당국 및 국제기구 대응 동향 모니터링"
       ],
-      "detail": "스페인 (마드리드)의 전략적 위치와 경제적 영향력에 대한 분석 리포트입니다."
+      "detail": "스페인 (마드리드) 관련 최신 동향은 글로벌 경제 및 안보 구도에 중대한 영향을 미치고 있습니다."
     },
     "countryAliases": [
       "Spain",
@@ -1986,40 +2016,49 @@
     "lng": 4.9,
     "dx": -45,
     "dy": -55,
-    "title": "네덜란드 ASML 초미세 노광장비 수출 통제 및 원전 확대",
-    "shortTitle": "네덜란드 ASML·원전",
+    "title": "메타 AI안경 네덜란드서 판매 중단 명령…\"사생활 침해 우려\"(종합)",
+    "shortTitle": "메타 AI안경 네덜란드서",
     "live": {
-      "headline": "네덜란드 ASML 초미세 노광장비 수출 통제 및 원전 확대",
-      "time": "글로벌 모니터링",
+      "headline": "메타 AI안경 네덜란드서 판매 중단 명령…\"사생활 침해 우려\"(종합)",
+      "time": "2시간 전",
       "summary": [
-        "네덜란드 주요 경제·안보 핵심 현안 지속 모니터링",
-        "글로벌 공급망 및 국제 정세 파급 효과 분석",
-        "주요 외신 및 국제기구 정책 대응 동향"
+        "[실시간 속보] 메타 AI안경 네덜란드서 판매 중단 명령…\"사생활 침해 우려\"(종합)",
+        "(브뤼셀=연합뉴스) 현윤경 특파원 = 네덜란드 법원이 미국 빅테크 메타에 스마트 안경 판매를 즉각 중단할 것을 명령했다. 이 기기가 은밀한 촬영...",
+        "발행: 2시간 전 (연합뉴스 국제)"
       ],
-      "detail": "네덜란드 (암스테르담) 관련 주요 정책과 경제 동향을 24시간 실시간 모니터링하고 있습니다.",
+      "detail": "(브뤼셀=연합뉴스) 현윤경 특파원 = 네덜란드 법원이 미국 빅테크 메타에 스마트 안경 판매를 즉각 중단할 것을 명령했다. 이 기기가 은밀한 촬영...",
       "sources": [
         {
-          "title": "네덜란드 (암스테르담) 공식 현안 브리핑",
-          "url": "https://news.google.com",
-          "media": "글로벌 외신 종합"
+          "title": "메타 AI안경 네덜란드서 판매 중단 명령…\"사생활 침해 우려\"(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261224171451098",
+          "media": "연합뉴스 국제"
         }
       ]
     },
     "deepDive": {
-      "headline": "네덜란드 핵심 지정학적 리포트",
-      "tag": "심층 기획",
+      "headline": "네덜란드 주요 현안 심층 분석 및 지정학적 리포트",
+      "tag": "글로벌 심층 브리핑",
       "summary": [
-        "지역 안보 및 통상 협력 현황",
-        "글로벌 원자재 및 에너지 수급 동향",
-        "향후 정책 전망과 리스크 관리"
+        "네덜란드 관련 대외 통상 및 안보 파급 효과 점검",
+        "동아시아 및 글로벌 공급망에 미치는 영향 분석",
+        "주요 정책 당국 및 국제기구 대응 동향 모니터링"
       ],
-      "detail": "네덜란드 (암스테르담)의 전략적 위치와 경제적 영향력에 대한 분석 리포트입니다."
+      "detail": "네덜란드 (암스테르담) 관련 최신 동향은 글로벌 경제 및 안보 구도에 중대한 영향을 미치고 있습니다."
     },
     "countryAliases": [
       "Netherlands",
       "NL"
     ],
-    "relatedNews": []
+    "relatedNews": [
+      {
+        "title": "네덜란드, 메타에 스마트안경 판매 중지 명령…\"사생활 침해\"",
+        "category": "경제·테크",
+        "media": "연합뉴스 국제",
+        "time": "6시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224171400098",
+        "summary": "(브뤼셀=연합뉴스) 현윤경 특파원 = 네덜란드 법원이 미국 빅테크 메타에 스마트 안경 판매를 즉각 중단할 것을 명령했다. 이 기기가 은밀한 촬영..."
+      }
+    ]
   },
   {
     "id": "issue-ch",
@@ -2082,11 +2121,11 @@
     "shortTitle": "폴란드",
     "live": {
       "headline": "폴란드 \"러·벨라루스·우크라 접경 1200㎞ 전구간 드론 탐지망 둔다\" - 뉴스1",
-      "time": "59분 전",
+      "time": "9시간 전",
       "summary": [
         "[실시간 속보] 폴란드 \"러·벨라루스·우크라 접경 1200㎞ 전구간 드론 탐지망 둔다\" - 뉴스1",
         "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zaDNQWEtsekNucklDcTJ0dkN2NjdoejBJaGJaOTYw",
-        "발행: 59분 전 (구글 뉴스 세계)"
+        "발행: 9시간 전 (구글 뉴스 세계)"
       ],
       "detail": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zaDNQWEtsekNucklDcTJ0dkN2NjdoejBJaGJaOTYwVEU4MDk5OGpXU2hGVWxlVzAza3V0S0tHaEw5UkdjX0ZpLWUyQ0NKSzV6YU1J?oc=5\" tar",
       "sources": [
@@ -2116,7 +2155,7 @@
         "title": "韓 천무 사들인 폴란드, 독일 앞섰다…러시아 코앞에 로켓포 보내나 [밀리터리+] - 나우뉴스",
         "category": "정치·외교",
         "media": "구글 뉴스 세계",
-        "time": "22시간 전",
+        "time": "1일 전",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKNXM0WnZSZWRkd1E4RnB1elJoRzZDNXl4SmhHZnJXSFBHN29WTTkyRHFUSDYxQjJWUXROeGkzNjNOazJlM2FpbzIxWU9oWmdTMzlZb28zRXJ6cFJaMXJOeUc1UTVaYVZOQUN6WE1QcDc?oc=5",
         "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBKNXM0WnZSZWRkd1E4RnB1el..."
       },
@@ -2124,7 +2163,7 @@
         "title": "작년 日노동생산성, 한국에 밀린 OECD 31위…역대 최저",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "6시간 전",
+        "time": "15시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224081900073",
         "summary": "(도쿄=연합뉴스) 조성미 특파원 = 일본 근로자의 노동생산성이 한국과 폴란드에 밀리며 역대 가장 낮은 수준을 기록했다."
       }
@@ -2325,34 +2364,34 @@
     "lng": 32.8,
     "dx": 45,
     "dy": 35,
-    "title": "튀르키예 인플레이션 진정과 중동-유럽 가교 외교",
-    "shortTitle": "튀르키예 중동중재외교",
+    "title": "튀르키예, '메이드인 유럽' 맞불…\"방산·안보 협력에도 악영향\"",
+    "shortTitle": "튀르키예, 메이드인 유럽",
     "live": {
-      "headline": "튀르키예 인플레이션 진정과 중동-유럽 가교 외교",
-      "time": "글로벌 모니터링",
+      "headline": "튀르키예, '메이드인 유럽' 맞불…\"방산·안보 협력에도 악영향\"",
+      "time": "8시간 전",
       "summary": [
-        "튀르키예 주요 경제·안보 핵심 현안 지속 모니터링",
-        "글로벌 공급망 및 국제 정세 파급 효과 분석",
-        "주요 외신 및 국제기구 정책 대응 동향"
+        "[실시간 속보] 튀르키예, '메이드인 유럽' 맞불…\"방산·안보 협력에도 악영향\"",
+        "(이스탄불=연합뉴스) 류미나 특파원 = 튀르키예가 유럽연합(EU)의 역내산 우대 규정인 '메이드 인 유럽'에서 배제될 가능성에 반발하며 방산·안...",
+        "발행: 8시간 전 (연합뉴스 국제)"
       ],
-      "detail": "튀르키예 (앙카라) 관련 주요 정책과 경제 동향을 24시간 실시간 모니터링하고 있습니다.",
+      "detail": "(이스탄불=연합뉴스) 류미나 특파원 = 튀르키예가 유럽연합(EU)의 역내산 우대 규정인 '메이드 인 유럽'에서 배제될 가능성에 반발하며 방산·안...",
       "sources": [
         {
-          "title": "튀르키예 (앙카라) 공식 현안 브리핑",
-          "url": "https://news.google.com",
-          "media": "글로벌 외신 종합"
+          "title": "튀르키예, '메이드인 유럽' 맞불…\"방산·안보 협력에도 악영향\"",
+          "url": "https://www.yna.co.kr/view/AKR20261224164700108",
+          "media": "연합뉴스 국제"
         }
       ]
     },
     "deepDive": {
-      "headline": "튀르키예 핵심 지정학적 리포트",
-      "tag": "심층 기획",
+      "headline": "튀르키예 주요 현안 심층 분석 및 지정학적 리포트",
+      "tag": "글로벌 심층 브리핑",
       "summary": [
-        "지역 안보 및 통상 협력 현황",
-        "글로벌 원자재 및 에너지 수급 동향",
-        "향후 정책 전망과 리스크 관리"
+        "튀르키예 관련 대외 통상 및 안보 파급 효과 점검",
+        "동아시아 및 글로벌 공급망에 미치는 영향 분석",
+        "주요 정책 당국 및 국제기구 대응 동향 모니터링"
       ],
-      "detail": "튀르키예 (앙카라)의 전략적 위치와 경제적 영향력에 대한 분석 리포트입니다."
+      "detail": "튀르키예 (앙카라) 관련 최신 동향은 글로벌 경제 및 안보 구도에 중대한 영향을 미치고 있습니다."
     },
     "countryAliases": [
       "Turkey",
@@ -2376,11 +2415,11 @@
     "shortTitle": "성탄 트리·타이어",
     "live": {
       "headline": "[쇼츠] 성탄 트리·타이어 '활활'…헤즈볼라 반정부 시위 격화",
-      "time": "5시간 전",
+      "time": "13시간 전",
       "summary": [
         "[실시간 속보] [쇼츠] 성탄 트리·타이어 '활활'…헤즈볼라 반정부 시위 격화",
         "(서울=연합뉴스) 군사 활동 금지와 무기 밀반입 혐의자 기소 등 정부 결정에 반발하는 레바논 무장정파 헤즈볼라의 시위 수위가 갈수록 높아지고 있...",
-        "발행: 5시간 전 (연합뉴스 국제)"
+        "발행: 13시간 전 (연합뉴스 국제)"
       ],
       "detail": "(서울=연합뉴스) 군사 활동 금지와 무기 밀반입 혐의자 기소 등 정부 결정에 반발하는 레바논 무장정파 헤즈볼라의 시위 수위가 갈수록 높아지고 있...",
       "sources": [
@@ -2412,31 +2451,39 @@
         "title": "[영상] 흙더미로 도로 막고 불태우고…격화하는 헤즈볼라 반정부 시위",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "7시간 전",
+        "time": "16시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224074200704",
         "summary": "(서울=연합뉴스) 군사 활동 금지와 무기 밀반입 혐의자 기소 등 정부 결정에 반발하는 레바논 무장정파 헤즈볼라의 시위 수위가 갈수록 높아지고 있..."
       },
       {
-        "title": "네타냐후 실각 후 이스라엘 아랍계 폭행 급증…인종 갈등 확산 - 동아일보",
-        "category": "정치·외교",
-        "media": "구글 뉴스 세계",
-        "time": "2시간 전",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3ekpVM2hOSDYzRkgyZ01JR1BnN0RXaUFTTVlCV01IaDM5a3BQUEh1c2lmMV80cDYyRDQtdndja0dOTk9kZHltMG1lZ1Rjbjc4Vm5BbDRDcHlPczNqZE9adnU0SkcwX2dDbE5fUEtnd0I5Q1HSAWZBVV95cUxQcGllelJ0RzFMb3lsTkwzMFdQQV9vU0xvLW53QXJoMFAxQVAxOVpMZHk5ampQZ001ZlRmYkZpR0J6d2ZRZ0hsUWVoVXFFM1NtZW9Ec3pieUlyeHpQY045N1piR3haWWc?oc=5",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFA3ekpVM2hOSDYzRkgyZ01JR1..."
+        "title": "국가자격시험 AI부정 검증대상 8천901명 추려…\"의심단계 아냐\"",
+        "category": "경제·테크",
+        "media": "연합뉴스 경제",
+        "time": "6시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224170600530",
+        "summary": "(서울=연합뉴스) 옥성구 기자 = 정부가 국가자격시험에서 인공지능(AI)을 활용한 부정행위가 있었는지 전수조사하는 가운데 본격적인 검증 대상 8..."
       },
       {
-        "title": "공항 진입로 봉쇄에 성탄트리 방화까지…헤즈볼라 반정부 시위 격화 - 연합뉴스TV",
+        "title": "트럼프 \"이란 공격, 급한 일 아냐\"…이스라엘 새 총리도 신중론 - 노컷뉴스",
         "category": "정치·외교",
         "media": "구글 뉴스 세계",
-        "time": "13시간 전",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kOEYxVjBocV9KSDFfR0RwRDNIUWw2dERnWURaeHZEck16SXZ3aFIyaDJNQWVnaXdBdHN0d21WVXdzemtCTEFib0sxVWhEUU4wTHBnWHd3cG5Wb0tGSXEtdHJFYXJJV2c?oc=5",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kOEYxVjBocV9KSDFfR0RwRD..."
+        "time": "10시간 전",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlOFBralhKNkFnQldfY2p3LUQ5UDJvcDlWSzVQSWs1c3RjbTB2MXBYNTlHc1pFOGYtbFVIeHFKemtJTElCek9EdXhvVlFXamV4QlE?oc=5",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlOFBralhKNkFnQldfY2p3LU..."
+      },
+      {
+        "title": "반정부 시위 부추긴 네타냐후…‘유대계가 아랍계 폭행’ 갈등 확산 - 동아일보",
+        "category": "정치·외교",
+        "media": "구글 뉴스 세계",
+        "time": "10시간 전",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3ekpVM2hOSDYzRkgyZ01JR1BnN0RXaUFTTVlCV01IaDM5a3BQUEh1c2lmMV80cDYyRDQtdndja0dOTk9kZHltMG1lZ1Rjbjc4Vm5BbDRDcHlPczNqZE9adnU0SkcwX2dDbE5fUEtnd0I5Q1HSAWZBVV95cUxQcGllelJ0RzFMb3lsTkwzMFdQQV9vU0xvLW53QXJoMFAxQVAxOVpMZHk5ampQZ001ZlRmYkZpR0J6d2ZRZ0hsUWVoVXFFM1NtZW9Ec3pieUlyeHpQY045N1piR3haWWc?oc=5",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFA3ekpVM2hOSDYzRkgyZ01JR1..."
       },
       {
         "title": "부럽다, 보안전문 VC... 이스라엘 ‘맑은 윗물’ 투자생태계 [K-시큐리티 글로벌도약-강국동향②] - 보안뉴스",
         "category": "경제·테크",
         "media": "구글 뉴스 테크",
-        "time": "9시간 전",
+        "time": "18시간 전",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MY2g2eHFKTHpqcFh4MmtKeU1jcE8tbkFYVnkyUHIzX0k0MUxpZW01bWt5NDZseDA3YUliMlM0VEhrQjdsM2VFNDNrSU5nNzVrTm5udGprLVBnOE9EZDlSYlFFR3NsanY0R3pN?oc=5",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9MY2g2eHFKTHpqcFh4MmtKeU1jcE8tbk..."
       }
@@ -2453,21 +2500,21 @@
     "lng": 51.4,
     "dx": -25,
     "dy": -40,
-    "title": "이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
-    "shortTitle": "이란 혁명수비대 호르무즈",
+    "title": "마크롱, 이란 대통령에 \"프랑스 겨냥 적대행위 중단해야\"",
+    "shortTitle": "마크롱, 이란 대통령에",
     "live": {
-      "headline": "이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
-      "time": "1시간 전",
+      "headline": "마크롱, 이란 대통령에 \"프랑스 겨냥 적대행위 중단해야\"",
+      "time": "3시간 전",
       "summary": [
-        "[실시간 속보] 이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
-        "(카이로=연합뉴스) 김상훈 특파원 = 이란 이슬람혁명수비대(IRGC)는 24일(현지시간) 호르무즈 해협에서 미군의 자율운항 무인수상정(USV) ...",
-        "발행: 1시간 전 (연합뉴스 국제)"
+        "[실시간 속보] 마크롱, 이란 대통령에 \"프랑스 겨냥 적대행위 중단해야\"",
+        "(파리=연합뉴스) 김정은 특파원 = 에마뉘엘 마크롱 프랑스 대통령은 24일(현지시간) 마수드 페제시키안 이란 대통령에게 프랑스에 대한 적대 행위...",
+        "발행: 3시간 전 (연합뉴스 국제)"
       ],
-      "detail": "(카이로=연합뉴스) 김상훈 특파원 = 이란 이슬람혁명수비대(IRGC)는 24일(현지시간) 호르무즈 해협에서 미군의 자율운항 무인수상정(USV) ...",
+      "detail": "(파리=연합뉴스) 김정은 특파원 = 에마뉘엘 마크롱 프랑스 대통령은 24일(현지시간) 마수드 페제시키안 이란 대통령에게 프랑스에 대한 적대 행위...",
       "sources": [
         {
-          "title": "이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
-          "url": "https://www.yna.co.kr/view/AKR20261224148400079",
+          "title": "마크롱, 이란 대통령에 \"프랑스 겨냥 적대행위 중단해야\"",
+          "url": "https://www.yna.co.kr/view/AKR20261225000600081",
           "media": "연합뉴스 국제"
         }
       ]
@@ -2489,44 +2536,36 @@
     ],
     "relatedNews": [
       {
+        "title": "이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "10시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224148400079",
+        "summary": "(카이로=연합뉴스) 김상훈 특파원 = 이란 이슬람혁명수비대(IRGC)는 24일(현지시간) 호르무즈 해협에서 미군의 자율운항 무인수상정(USV) ..."
+      },
+      {
         "title": "트럼프 \"이란 타격 급한일 아냐\"…아이젠코트 만난뒤 신중 기류",
         "category": "정치·외교",
         "media": "연합뉴스 국제",
-        "time": "2시간 전",
+        "time": "11시간 전",
         "url": "https://www.yna.co.kr/view/AKR20261224126500009",
         "summary": "(서울=연합뉴스) 현영복 기자 = 도널드 트럼프 미국 대통령은 23일(현지시간) 이란에 대한 군사작전 재개를 여전히 검토 중이지만 급하게 결정할..."
       },
       {
-        "title": "\"美 해상봉쇄에 이란 원유수출 '제로' 수준\"",
-        "category": "경제·테크",
-        "media": "연합뉴스 국제",
-        "time": "7시간 전",
-        "url": "https://www.yna.co.kr/view/AKR20261224067500009",
-        "summary": "(서울=연합뉴스) 강훈상 기자 = 미국 해상 봉쇄가 반년 가까이 이어지면서 이란의 원유 수출이 사실상 '제로'(0) 수준에 근접했다고 뉴욕타임스..."
-      },
-      {
-        "title": "트럼프 \"이란 타격 안 급해\"…아이젠코트 만난 후 신중 기류 - 연합뉴스TV",
+        "title": "트럼프 \"이란 공격, 급한 일 아냐\"…이스라엘 새 총리도 신중론 - 노컷뉴스",
         "category": "정치·외교",
         "media": "구글 뉴스 세계",
-        "time": "2시간 전",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiSWJBOGFkdU1hQzdWWm9ZWWIzcTFmOTZpSEJqTUlXUlFHTXI4dEZTUnNzUGZ0RzMxNzR1NEFuOE03b3BYQjM1bVhwS0liMUozcTZoODZqcmFrS3R3OHAwT1lNM3MtTHc?oc=5",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiSWJBOGFkdU1hQzdWWm9ZWW..."
+        "time": "10시간 전",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlOFBralhKNkFnQldfY2p3LUQ5UDJvcDlWSzVQSWs1c3RjbTB2MXBYNTlHc1pFOGYtbFVIeHFKemtJTElCek9EdXhvVlFXamV4QlE?oc=5",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlOFBralhKNkFnQldfY2p3LU..."
       },
       {
-        "title": "\"이란, 엔비디아 칩 탑재한 드론으로 미군 공격했다\" - 조선일보",
+        "title": "테헤란 차량 폭발 사망 과학자, 이란 화학무기 개발 관여 의혹 - 조선일보",
         "category": "정치·외교",
         "media": "구글 뉴스 세계",
         "time": "1일 전",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOVRhZnY1R01nS05mZkVOMmFhTmRMdW5xV1R1NkNOLTVaY0xIc0xmOW5saEw1YW5OdEtqT1FqWmJjWk9KUTYwc1E0cVktZjB4TEwxSkxwMXNINnd3bi15eHMzd2ROWmtqNTVmMTQwWXYxOVM3WWNPemVEOXM3THBNZEk0MnpOWlhlVDhIcFJqV1NWX3VlLU90T2hZUkg0QQ?oc=5",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOOVRhZnY1R01nS05mZkVOMm..."
-      },
-      {
-        "title": "이란 안보 수장, 이란군 피살에 \"고통스러운 보복 기다릴 것\" - 연합인포맥스",
-        "category": "정치·외교",
-        "media": "구글 뉴스 세계",
-        "time": "1일 전",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12SVRBd2xwRy1CNExUMGxaYUgtOUNqT3hXQXhXTXNKVm1Zd3pyZG52eEZEcUEtZXNVXzRET2ozUTBXdGJFVXFJNzFkU0FNMHlHRmNfdllLWXV0dWtEbEg5TEtSTkp3NG9OeGQtMF9GcDA?oc=5",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE12SVRBd2xwRy1CNExUMGxaYU..."
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYVZwX2RRY0hFV1FKcm11R1hzamhaWktDX2NmOHZWdU8zWENjZnpneUxkX0F5ZFUybUpmSmlzcm1idVlQV0RVbXBxM2R3YWV3Y0hNeGdxRFZ2cmp5VU5iNGtHeG9MaFVQeVBaOXlZcFo5aE85QjBSMWZyUEgzZkhKTWdPRWthd3JFS2ZqX0hlX2E0dV90dHNnMTJETUxEdw?oc=5",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOYVZwX2RRY0hFV1FKcm11R1..."
       }
     ]
   },
@@ -2633,34 +2672,34 @@
     "lng": 36.3,
     "dx": -35,
     "dy": -20,
-    "title": "시리아 국경 분쟁 지역 공습과 중동 피란민 위기",
-    "shortTitle": "시리아 안보정세불안",
+    "title": "시리아 수도 다마스쿠스서 차량 폭발…3명 사망·7명 부상",
+    "shortTitle": "시리아 수도 다마스쿠스서",
     "live": {
-      "headline": "시리아 국경 분쟁 지역 공습과 중동 피란민 위기",
-      "time": "글로벌 모니터링",
+      "headline": "시리아 수도 다마스쿠스서 차량 폭발…3명 사망·7명 부상",
+      "time": "2시간 전",
       "summary": [
-        "시리아 주요 경제·안보 핵심 현안 지속 모니터링",
-        "글로벌 공급망 및 국제 정세 파급 효과 분석",
-        "주요 외신 및 국제기구 정책 대응 동향"
+        "[실시간 속보] 시리아 수도 다마스쿠스서 차량 폭발…3명 사망·7명 부상",
+        "(카이로=연합뉴스) 김상훈 특파원 = 시리아 수도 다마스쿠스 도심에서 차량 폭발 사건이 발생해 3명이 숨지고 7명이 다쳤다고 AFP 통신이 24...",
+        "발행: 2시간 전 (연합뉴스 국제)"
       ],
-      "detail": "시리아 (다마스쿠스) 관련 주요 정책과 경제 동향을 24시간 실시간 모니터링하고 있습니다.",
+      "detail": "(카이로=연합뉴스) 김상훈 특파원 = 시리아 수도 다마스쿠스 도심에서 차량 폭발 사건이 발생해 3명이 숨지고 7명이 다쳤다고 AFP 통신이 24...",
       "sources": [
         {
-          "title": "시리아 (다마스쿠스) 공식 현안 브리핑",
-          "url": "https://news.google.com",
-          "media": "글로벌 외신 종합"
+          "title": "시리아 수도 다마스쿠스서 차량 폭발…3명 사망·7명 부상",
+          "url": "https://www.yna.co.kr/view/AKR20261225000800079",
+          "media": "연합뉴스 국제"
         }
       ]
     },
     "deepDive": {
-      "headline": "시리아 핵심 지정학적 리포트",
-      "tag": "심층 기획",
+      "headline": "시리아 주요 현안 심층 분석 및 지정학적 리포트",
+      "tag": "글로벌 심층 브리핑",
       "summary": [
-        "지역 안보 및 통상 협력 현황",
-        "글로벌 원자재 및 에너지 수급 동향",
-        "향후 정책 전망과 리스크 관리"
+        "시리아 관련 대외 통상 및 안보 파급 효과 점검",
+        "동아시아 및 글로벌 공급망에 미치는 영향 분석",
+        "주요 정책 당국 및 국제기구 대응 동향 모니터링"
       ],
-      "detail": "시리아 (다마스쿠스)의 전략적 위치와 경제적 영향력에 대한 분석 리포트입니다."
+      "detail": "시리아 (다마스쿠스) 관련 최신 동향은 글로벌 경제 및 안보 구도에 중대한 영향을 미치고 있습니다."
     },
     "countryAliases": [
       "Syria",
@@ -2817,21 +2856,21 @@
     "lng": 31.2,
     "dx": -55,
     "dy": -30,
-    "title": "이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
-    "shortTitle": "이란 혁명수비대 호르무즈",
+    "title": "시리아 수도 다마스쿠스서 차량 폭발…3명 사망·7명 부상",
+    "shortTitle": "시리아 수도 다마스쿠스서",
     "live": {
-      "headline": "이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
-      "time": "1시간 전",
+      "headline": "시리아 수도 다마스쿠스서 차량 폭발…3명 사망·7명 부상",
+      "time": "2시간 전",
       "summary": [
-        "[실시간 속보] 이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
-        "(카이로=연합뉴스) 김상훈 특파원 = 이란 이슬람혁명수비대(IRGC)는 24일(현지시간) 호르무즈 해협에서 미군의 자율운항 무인수상정(USV) ...",
-        "발행: 1시간 전 (연합뉴스 국제)"
+        "[실시간 속보] 시리아 수도 다마스쿠스서 차량 폭발…3명 사망·7명 부상",
+        "(카이로=연합뉴스) 김상훈 특파원 = 시리아 수도 다마스쿠스 도심에서 차량 폭발 사건이 발생해 3명이 숨지고 7명이 다쳤다고 AFP 통신이 24...",
+        "발행: 2시간 전 (연합뉴스 국제)"
       ],
-      "detail": "(카이로=연합뉴스) 김상훈 특파원 = 이란 이슬람혁명수비대(IRGC)는 24일(현지시간) 호르무즈 해협에서 미군의 자율운항 무인수상정(USV) ...",
+      "detail": "(카이로=연합뉴스) 김상훈 특파원 = 시리아 수도 다마스쿠스 도심에서 차량 폭발 사건이 발생해 3명이 숨지고 7명이 다쳤다고 AFP 통신이 24...",
       "sources": [
         {
-          "title": "이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
-          "url": "https://www.yna.co.kr/view/AKR20261224148400079",
+          "title": "시리아 수도 다마스쿠스서 차량 폭발…3명 사망·7명 부상",
+          "url": "https://www.yna.co.kr/view/AKR20261225000800079",
           "media": "연합뉴스 국제"
         }
       ]
@@ -2850,47 +2889,64 @@
       "Egypt",
       "EG"
     ],
-    "relatedNews": []
+    "relatedNews": [
+      {
+        "title": "[월드&포토] 최악은 지났다?…조심스러운 희망에 들뜬 베들레헴 성탄 전야",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "6시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224171200079",
+        "summary": "(카이로=연합뉴스) 김상훈 특파원 = 예수의 탄생지로 알려진 요르단강 서안 베들레헴 구유 광장에 24일(현지시간) 크리스마스이브를 기념하려는 수..."
+      },
+      {
+        "title": "이란 혁명수비대 \"호르무즈 해협서 美 무인정 'GARC' 파괴\"",
+        "category": "정치·외교",
+        "media": "연합뉴스 국제",
+        "time": "10시간 전",
+        "url": "https://www.yna.co.kr/view/AKR20261224148400079",
+        "summary": "(카이로=연합뉴스) 김상훈 특파원 = 이란 이슬람혁명수비대(IRGC)는 24일(현지시간) 호르무즈 해협에서 미군의 자율운항 무인수상정(USV) ..."
+      }
+    ]
   },
   {
     "id": "issue-za",
-    "category": "politics",
-    "categoryName": "정치·외교",
-    "color": "#3b82f6",
+    "category": "economy",
+    "categoryName": "경제·테크",
+    "color": "#ef4444",
     "country": "남아공 (프리토리아)",
     "flag": "🇿🇦",
     "lat": -25.7,
     "lng": 28.2,
     "dx": 45,
     "dy": 35,
-    "title": "“들판서 20·30대 시신 9구 발견” 폭력조직 충돌했나… ‘불법채굴’ 남아공 판자촌 총격 사건 [월드픽] - 서울신문",
-    "shortTitle": "들판서 20·30대 시신",
+    "title": "남아공 연립정부 출범 이후 전력난 해소와 경제 개혁",
+    "shortTitle": "남아공 연정·경제개혁",
     "live": {
-      "headline": "“들판서 20·30대 시신 9구 발견” 폭력조직 충돌했나… ‘불법채굴’ 남아공 판자촌 총격 사건 [월드픽] - 서울신문",
-      "time": "10시간 전",
+      "headline": "남아공 연립정부 출범 이후 전력난 해소와 경제 개혁",
+      "time": "글로벌 모니터링",
       "summary": [
-        "[실시간 속보] “들판서 20·30대 시신 9구 발견” 폭력조직 충돌했나… ‘불법채굴’ 남아공 판자촌 총격 사건 [월드픽] - 서울신문",
-        "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXBBaGdNNUpWZVFiSlhCWERXZ2ZNSnd1eEZDTDBzUDZmM09f",
-        "발행: 10시간 전 (구글 뉴스 세계)"
+        "남아공 주요 경제·안보 핵심 현안 지속 모니터링",
+        "글로벌 공급망 및 국제 정세 파급 효과 분석",
+        "주요 외신 및 국제기구 정책 대응 동향"
       ],
-      "detail": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXBBaGdNNUpWZVFiSlhCWERXZ2ZNSnd1eEZDTDBzUDZmM09femprcXZfd01jLTl6TmVMTXdJNzJROE5zYUlranF3d2N4TnhERFRKcEFtSGFCWm5JOUR6cW",
+      "detail": "남아공 (프리토리아) 관련 주요 정책과 경제 동향을 24시간 실시간 모니터링하고 있습니다.",
       "sources": [
         {
-          "title": "“들판서 20·30대 시신 9구 발견” 폭력조직 충돌했나… ‘불법채굴’ 남아공 판자촌 총격 사건 [월드픽] - 서울신문",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXBBaGdNNUpWZVFiSlhCWERXZ2ZNSnd1eEZDTDBzUDZmM09femprcXZfd01jLTl6TmVMTXdJNzJROE5zYUlranF3d2N4TnhERFRKcEFtSGFCWm5JOUR6cW5NLTAwUG9mZkcta1Nnd2ViVGZkeXpyOGRYVXFhV3JFdU1aaFAwT0JvNTdCV1ZTRQ?oc=5",
-          "media": "구글 뉴스 세계"
+          "title": "남아공 (프리토리아) 공식 현안 브리핑",
+          "url": "https://news.google.com",
+          "media": "글로벌 외신 종합"
         }
       ]
     },
     "deepDive": {
-      "headline": "남아공 주요 현안 심층 분석 및 지정학적 리포트",
-      "tag": "글로벌 심층 브리핑",
+      "headline": "남아공 핵심 지정학적 리포트",
+      "tag": "심층 기획",
       "summary": [
-        "남아공 관련 대외 통상 및 안보 파급 효과 점검",
-        "동아시아 및 글로벌 공급망에 미치는 영향 분석",
-        "주요 정책 당국 및 국제기구 대응 동향 모니터링"
+        "지역 안보 및 통상 협력 현황",
+        "글로벌 원자재 및 에너지 수급 동향",
+        "향후 정책 전망과 리스크 관리"
       ],
-      "detail": "남아공 (프리토리아) 관련 최신 동향은 글로벌 경제 및 안보 구도에 중대한 영향을 미치고 있습니다."
+      "detail": "남아공 (프리토리아)의 전략적 위치와 경제적 영향력에 대한 분석 리포트입니다."
     },
     "countryAliases": [
       "South Africa",
